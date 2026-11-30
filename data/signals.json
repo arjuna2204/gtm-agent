@@ -59,7 +59,10 @@
  "0047de1260953bfc": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-08-03",
   "detail": "Reported by TradingView",
@@ -168,7 +171,10 @@
  "008fb053c8921fe1": {
   "company_id": "flex",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Amy B. Schwetz",
+   "role": "CFO"
   },
   "date": "2026-10-01",
   "detail": "Reported by Flextronics",
@@ -768,7 +774,10 @@
  "03189e45e6361a1b": {
   "company_id": "robinhood",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-14",
   "detail": "Reported by Daily Voice Of Asia",
@@ -1031,7 +1040,10 @@
  "052527dea12b3fba": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by bloomingbit",
@@ -1313,7 +1325,10 @@
  "06c3d72ef8174cc9": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-11",
   "detail": "Reported by DairyNews.today",
@@ -1749,7 +1764,10 @@
  "0a4e6e471f7106d7": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-09",
   "detail": "Reported by TechGig",
@@ -2034,7 +2052,10 @@
  "0c71c7b527cd51d7": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "",
+   "role": "CFO"
   },
   "date": "2026-09-11",
   "detail": "Reported by Crypto News",
@@ -2545,7 +2566,10 @@
  "0f643a28f69e78ae": {
   "company_id": "robinhood",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-13",
   "detail": "Reported by Finextra Research",
@@ -2762,7 +2786,10 @@
  "10b9c25e73af0b3e": {
   "company_id": "monzo",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-25",
   "detail": "Reported by MyJoyOnline",
@@ -2795,7 +2822,10 @@
  "10ca2f25a17f94e7": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-18",
   "detail": "Reported by The Globe and Mail",
@@ -2847,7 +2877,10 @@
  "110337e69c67d14d": {
   "company_id": "current",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-07-31",
   "detail": "Reported by digitimes",
@@ -3344,7 +3377,10 @@
  "146d6c073101a7cf": {
   "company_id": "unit",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-27",
   "detail": "Reported by finance.biggo.com",
@@ -4997,7 +5033,10 @@
  "1dce43544e2b9e05": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-23",
   "detail": "Reported by TipRanks",
@@ -5068,7 +5107,10 @@
  "1e1dda156a2479fa": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "Chief Financial Officer"
   },
   "date": "2026-09-10",
   "detail": "Reported by PR Newswire",
@@ -5101,7 +5143,10 @@
  "1e541bd92bf23746": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by Cryptonews.net",
@@ -5212,7 +5257,10 @@
  "1f44ec396390cbdc": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-17",
   "detail": "Reported by Kalkine",
@@ -5419,7 +5467,10 @@
  "20819f7920da756b": {
   "company_id": "moment",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-16",
   "detail": "Reported by StreetInsider",
@@ -5509,7 +5560,10 @@
  "2197ce69748aa35b": {
   "company_id": "robinhood",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-12",
   "detail": "Reported by MLQ.ai",
@@ -5734,7 +5788,10 @@
  "2307bc57c4b0bf5b": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "CFO"
   },
   "date": "2026-09-11",
   "detail": "Reported by egr.global",
@@ -6138,7 +6195,10 @@
  "25caeb0f16e8db59": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-18",
   "detail": "Reported by Quiver Quantitative",
@@ -6209,7 +6269,10 @@
  "263f83f29c15f594": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-02",
   "detail": "Reported by https://hrtoday.in/",
@@ -6261,7 +6324,10 @@
  "26dfb755a2bfdb5c": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-22",
   "detail": "Reported by FashionNetwork France",
@@ -6636,7 +6702,10 @@
  "29251d7ddfc6dd22": {
   "company_id": "kura-oncology",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Jennifer Fulk",
+   "role": "Chief Financial Officer"
   },
   "date": "2026-09-08",
   "detail": "Reported by Minichart",
@@ -7578,7 +7647,10 @@
  "2e85e3476816c0c1": {
   "company_id": "flex",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-15",
   "detail": "Reported by PR Newswire",
@@ -8246,7 +8318,10 @@
  "32a7e0ea2d18b9ad": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-23",
   "detail": "Reported by kalkine.ca",
@@ -8591,7 +8666,10 @@
  "3430bc392a09ef64": {
   "company_id": "novo",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-25",
   "detail": "Reported by www.lifesciencefocus.com",
@@ -8605,7 +8683,10 @@
  "3432453cde5c1b2b": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by TradingView",
@@ -8754,7 +8835,10 @@
  "352b3754d0557fe0": {
   "company_id": "coinbase",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-03",
   "detail": "Reported by CFO Dive",
@@ -8801,7 +8885,10 @@
  "35b14fb32d0d9770": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-17",
   "detail": "Reported by Investing.com",
@@ -8912,7 +8999,10 @@
  "36841cb491dc997d": {
   "company_id": "robinhood",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-18",
   "detail": "Reported by FinanceFeeds",
@@ -8945,7 +9035,10 @@
  "36cb7e99deddaa04": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by CoinDesk",
@@ -9285,7 +9378,10 @@
  "388156c54d5484db": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-07",
   "detail": "Reported by CNBC",
@@ -9470,7 +9566,10 @@
  "3983636f07fd6b0c": {
   "company_id": "public",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-15",
   "detail": "Reported by WCBU Peoria",
@@ -9484,7 +9583,10 @@
  "398e55bcf2de368d": {
   "company_id": "robinhood",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-12",
   "detail": "Reported by Investing.com",
@@ -9517,7 +9619,10 @@
  "39e0c4b7dc934ed6": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "",
+   "role": "CFO"
   },
   "date": "2026-09-11",
   "detail": "Reported by The Information",
@@ -9569,7 +9674,10 @@
  "3a39b32ec07ea8c3": {
   "company_id": "kalshi",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-10",
   "detail": "Reported by Bloomberg.com",
@@ -9640,7 +9748,10 @@
  "3a83b5fcaeb3c5cb": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "Chief Financial Officer"
   },
   "date": "2026-09-11",
   "detail": "Reported by Casino.org",
@@ -9675,7 +9786,10 @@
  "3a91d09b11a67c79": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-08-17",
   "detail": "Reported by Investing.com",
@@ -10252,7 +10366,10 @@
  "3ecc50ee2dd8cded": {
   "company_id": "monzo",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-24",
   "detail": "Reported by TechTrendsKE",
@@ -10706,7 +10823,10 @@
  "40e07ba27a5c751d": {
   "company_id": "current",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-12",
   "detail": "Reported by TradingView",
@@ -11005,7 +11125,10 @@
  "424516be4baf501e": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-12",
   "detail": "Reported by Storyboard18",
@@ -11768,7 +11891,10 @@
  "480e0954b866c122": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-23",
   "detail": "Reported by Kalkine",
@@ -11820,7 +11946,10 @@
  "48521b769beaf832": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "",
+   "role": "Chief Financial Officer"
   },
   "date": "2026-09-11",
   "detail": "Reported by WSJ",
@@ -11989,7 +12118,10 @@
  "49198fee67bdeee3": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-02",
   "detail": "Reported by The Hershey Company",
@@ -12714,7 +12846,10 @@
  "4c74414508009f8b": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-27",
   "detail": "Reported by TradingView",
@@ -13068,7 +13203,10 @@
  "4ef530185953a549": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "Chief Financial Officer"
   },
   "date": "2026-09-12",
   "detail": "Reported by Bonus.com",
@@ -13408,7 +13546,10 @@
  "5135516349bda5a9": {
   "company_id": "wise",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-21",
   "detail": "Reported by Wise County Messenger",
@@ -13574,7 +13715,10 @@
  "51f1bded7a41b51b": {
   "company_id": "public",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-06",
   "detail": "Reported by Yahoo Finance",
@@ -13969,7 +14113,10 @@
  "54bdda3d188992e4": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-23",
   "detail": "Reported by TradingView",
@@ -14062,7 +14209,10 @@
  "5559f14618f3a82d": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-17",
   "detail": "Reported by StreetInsider",
@@ -14342,7 +14492,10 @@
  "571ea368ce306b28": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-13",
   "detail": "Reported by Multibagg AI",
@@ -14413,7 +14566,10 @@
  "57d4350d442d4ead": {
   "company_id": "kura-oncology",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-08",
   "detail": "Reported by marketscreener.com",
@@ -14697,7 +14853,10 @@
  "598fce16958e5b29": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-28",
   "detail": "Reported by Kalkine",
@@ -14711,7 +14870,10 @@
  "599ad32c94fd69da": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-05",
   "detail": "Reported by GlobeNewswire",
@@ -15361,7 +15523,10 @@
  "5db9a4509c9bb479": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-09",
   "detail": "Reported by Kalkine",
@@ -15976,7 +16141,10 @@
  "60cc16994af03c97": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-10",
   "detail": "Reported by Investing.com",
@@ -16493,7 +16661,10 @@
  "64727d7e9dcd10d3": {
   "company_id": "robinhood",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-13",
   "detail": "Reported by scanx.trade",
@@ -16642,7 +16813,10 @@
  "64cd73eaef5fd3c9": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-02",
   "detail": "Reported by Reuters",
@@ -17145,7 +17319,10 @@
  "67a6b493a56f8ae9": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-22",
   "detail": "Reported by FashionNetwork - The World's Fashion Business News",
@@ -17159,7 +17336,10 @@
  "67bcd1a7278c6380": {
   "company_id": "robinhood",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-17",
   "detail": "Reported by FinTech Futures",
@@ -19298,7 +19478,10 @@
  "7540d47dae4e597c": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by Seeking Alpha",
@@ -20043,7 +20226,10 @@
  "7924800bf19ab057": {
   "company_id": "flex",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Amy B. Schwetz",
+   "role": "CFO"
   },
   "date": "2026-09-15",
   "detail": "Reported by Pluang",
@@ -21172,7 +21358,10 @@
  "7ef8ea1f6cb9fd92": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by Briefs Finance",
@@ -21320,7 +21509,10 @@
  "8000499896c841ef": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-19",
   "detail": "Reported by Kalkine",
@@ -21860,7 +22052,10 @@
  "835ccf7e85d247b9": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-19",
   "detail": "Reported by grafa.com",
@@ -22201,7 +22396,10 @@
  "85ca448ba1d55989": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "chief financial officer"
   },
   "date": "2026-09-11",
   "detail": "Reported by Gaming Intelligence",
@@ -22367,7 +22565,10 @@
  "8748b5ede1b6af46": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-03",
   "detail": "Reported by SAM Magazine",
@@ -22517,7 +22718,10 @@
  "88022987bfe4e87b": {
   "company_id": "public",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-27",
   "detail": "Reported by Business Wire",
@@ -22763,7 +22967,10 @@
  "89f294c692f2dbfc": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-26",
   "detail": "Reported by kalkine.co.uk",
@@ -22986,7 +23193,10 @@
  "8b8db829a2f66205": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-19",
   "detail": "Reported by Investing.com",
@@ -23801,7 +24011,10 @@
  "8fb0f7d3852df6c3": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "Chief Financial Officer"
   },
   "date": "2026-09-13",
   "detail": "Reported by Pulse 2.0",
@@ -24283,7 +24496,10 @@
  "92a0ed7ace18baf9": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by BigGo Finance",
@@ -25037,7 +25253,10 @@
  "96fbf7fb79123c15": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-03",
   "detail": "Reported by citybiz",
@@ -25493,7 +25712,10 @@
  "9aa69e3892063a2a": {
   "company_id": "robinhood",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-12",
   "detail": "Reported by TOKENPOST",
@@ -25773,7 +25995,10 @@
  "9c6136511e805e98": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-29",
   "detail": "Reported by Kalkine",
@@ -25844,7 +26069,10 @@
  "9c972a96c4295160": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-08-04",
   "detail": "Reported by Quiver Quantitative",
@@ -26128,7 +26356,10 @@
  "9f5eb8297cb0a31e": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "",
+   "role": "CFO"
   },
   "date": "2026-09-11",
   "detail": "Reported by sigma.world",
@@ -26707,7 +26938,10 @@
  "a36b3090e479c2ae": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-12",
   "detail": "Reported by Autocar Professional",
@@ -26895,7 +27129,10 @@
  "a53d69e54104fa11": {
   "company_id": "toast",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-25",
   "detail": "Reported by Nation’s Restaurant News",
@@ -28542,7 +28779,10 @@
  "afeba5a5d5ad0333": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by Reuters",
@@ -29109,7 +29349,10 @@
  "b45a5101cd1ead68": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "Chief Financial Officer"
   },
   "date": "2026-09-10",
   "detail": "Reported by citybiz",
@@ -29142,7 +29385,10 @@
  "b46dd1b983d749cd": {
   "company_id": "kura-oncology",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Jennifer Fulk",
+   "role": "Chief Financial Officer"
   },
   "date": "2026-09-08",
   "detail": "Reported by Yahoo Finance",
@@ -29251,7 +29497,10 @@
  "b5caad55e2a21280": {
   "company_id": "kalshi",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-10",
   "detail": "Reported by bloomingbit",
@@ -29918,7 +30167,10 @@
  "b94cc26e9336631a": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by Crypto Economy",
@@ -30293,7 +30545,10 @@
  "bbb869c67b2fb13b": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-30",
   "detail": "Reported by scanx.trade",
@@ -30345,7 +30600,10 @@
  "bbe4b88868987423": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by NEXTPredict",
@@ -31243,7 +31501,10 @@
  "c14ab317086e810a": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-19",
   "detail": "Reported by www.marketscreener.com",
@@ -31369,7 +31630,10 @@
  "c2602923d6dd9b2c": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-08",
   "detail": "Reported by ET Enterprise AI",
@@ -31881,7 +32145,10 @@
  "c5bdfc048b66c1a7": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-27",
   "detail": "Reported by Yahoo Finance",
@@ -32047,7 +32314,10 @@
  "c75f118f79bfdf27": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-19",
   "detail": "Reported by marketscreener.com",
@@ -32061,7 +32331,10 @@
  "c76337e45fec8702": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-08-28",
   "detail": "Reported by kalkine.com",
@@ -33627,7 +33900,10 @@
  "d18a951833d8d2bb": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-10-30",
   "detail": "Reported by StreetInsider",
@@ -33700,7 +33976,10 @@
  "d1fe41ac10f43e2a": {
   "company_id": "dave",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-07",
   "detail": "Reported by Crypto Briefing",
@@ -34194,7 +34473,10 @@
  "d536fa0331799799": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by Quartz",
@@ -35447,7 +35729,10 @@
  "de893d1e22a59ac4": {
   "company_id": "monzo",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-25",
   "detail": "Reported by FF News",
@@ -36163,7 +36448,10 @@
  "e302a61cb74b3200": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-10",
   "detail": "Reported by www.marketscreener.com",
@@ -36350,7 +36638,10 @@
  "e3df05ac1d47db55": {
   "company_id": "robinhood",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-12",
   "detail": "Reported by TradingView",
@@ -36633,7 +36924,10 @@
  "e5f1f4bb6d768109": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-24",
   "detail": "Reported by Kalkine Media",
@@ -37217,7 +37511,10 @@
  "e934f56e7f69fb52": {
   "company_id": "ramp",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-08-20",
   "detail": "Reported by RAMP - Radio and Music Pros",
@@ -37855,7 +38152,10 @@
  "ec7330300ccccfcb": {
   "company_id": "january",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-23",
   "detail": "Reported by www.marketscreener.com",
@@ -38078,7 +38378,10 @@
  "ef3034b96ea1f9e6": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "",
+   "role": "Chief Financial Officer"
   },
   "date": "2026-09-11",
   "detail": "Reported by Yahoo Finance",
@@ -38282,7 +38585,10 @@
  "f0022003b4465a2f": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "Warren Jenson",
+   "role": "Finance Chief Officer"
   },
   "date": "2026-09-10",
   "detail": "Reported by Cryptonews.net",
@@ -38356,7 +38662,10 @@
  "f131a6a6bc5a8ecc": {
   "company_id": "coinbase",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-09-04",
   "detail": "Reported by Yahoo Finance",
@@ -38505,7 +38814,10 @@
  "f1e60fb024b8180f": {
   "company_id": "mercury",
   "data": {
-   "needs_check": true
+   "confirmed": false,
+   "needs_check": false,
+   "person": "",
+   "role": ""
   },
   "date": "2026-11-03",
   "detail": "Reported by The Mercury",
@@ -39903,7 +40215,10 @@
  "fa1adbed02e65321": {
   "company_id": "polymarket",
   "data": {
-   "needs_check": true
+   "confirmed": true,
+   "needs_check": false,
+   "person": "",
+   "role": "CFO"
   },
   "date": "2026-09-10",
   "detail": "Reported by Bloomberg.com",

@@ -19,5 +19,12 @@
   "accounts": 315,
   "calls": 159,
   "cost_usd": 0.9838
+ },
+ {
+  "at": "2026-12-07T14:29:47+00:00",
+  "step": "weekly",
+  "accounts": 428,
+  "calls": 208,
+  "cost_usd": 1.5475
  }
 ]

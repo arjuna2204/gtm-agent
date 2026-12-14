@@ -1,13 +1,13 @@
 {
  "workflow": "collect-signals",
  "status": "success",
- "finished_at": "2026-12-13T02:08:07+00:00",
+ "finished_at": "2026-12-14T02:03:21+00:00",
  "days": "5",
- "run_url": "https://github.com/arjuna2204/gtm-agent/actions/runs/49054628025",
+ "run_url": "https://github.com/arjuna2204/gtm-agent/actions/runs/49195625116",
  "log_tail": [
   "....................",
   "----------------------------------------------------------------------",
-  "Ran 20 tests in 0.008s",
+  "Ran 20 tests in 0.007s",
   "",
   "OK",
   "  index 2026-12-11: HTTP 403",
@@ -16,9 +16,9 @@
   "  index 2026-12-08: HTTP 403",
   "  index 2026-12-07: HTTP 403",
   "Form D: 0 filings scanned, 0 operating companies kept, 0 new raise signals",
-  "Job boards: 191 seed boards polled, 0 new boards found for Form D companies, 3 new hiring signals",
-  "News: 150 companies checked, 2 new finance-leader signals",
-  "{\"run_at\": \"2026-12-13\", \"seconds\": 69, \"companies\": 490, \"companies_with_signals\": 470, \"signals\": {\"hiring\": 2363, \"leader\": 212, \"raise\": 304}}",
-  "Exported 470 companies (1189 KB) to site/gtm/data/app.json"
+  "Job boards: 191 seed boards polled, 0 new boards found for Form D companies, 1 new hiring signals",
+  "News: 150 companies checked, 4 new finance-leader signals",
+  "{\"run_at\": \"2026-12-14\", \"seconds\": 74, \"companies\": 490, \"companies_with_signals\": 470, \"signals\": {\"hiring\": 2364, \"leader\": 216, \"raise\": 304}}",
+  "Exported 470 companies (1190 KB) to site/gtm/data/app.json"
  ]
 }

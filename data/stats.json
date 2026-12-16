@@ -1,11 +1,11 @@
 {
  "run_at": "2026-12-16",
- "seconds": 270,
+ "seconds": 271,
  "companies": 608,
  "companies_with_signals": 588,
  "signals": {
-  "hiring": 2462,
-  "leader": 236,
+  "hiring": 2492,
+  "leader": 240,
   "raise": 425
  }
 }

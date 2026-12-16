@@ -32,6 +32,7 @@ h3{font-size:24px;line-height:1.2;margin:0 0 8px}
 .btn.line{background:transparent;color:var(--ink);border-color:var(--line)}.btn.line:hover{background:var(--card);color:var(--ink)}
 .btn.sm{min-height:38px;padding:0 16px;font-size:14px}
 .btn[disabled]{opacity:.5;cursor:not-allowed}
+.links a.btn,.links a.btn:hover{color:var(--ground)}
 /* blocks */
 section.band{border-bottom:1px solid var(--line)}
 section.band.white{background:var(--card)}

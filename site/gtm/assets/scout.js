@@ -81,7 +81,7 @@ export function scoreCompany(c, product, buyer, today = Date.now()) {
   reasons.region = !us ? "No US location found" : inStates ? (buyer.states.length ? `In ${c.state}` : "US-based") : "Outside the chosen states";
 
   parts.raise = 0; reasons.raise = "No raise in the funding window";
-  const raises = c.signals.filter(s => s.type === "raise").sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+  const raises = c.signals.filter(s => s.type === "raise" && !isTinyRaise(s)).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
   if (raises.length) {
     const r = raises[0], d = daysSince(r.date, today);
     if (d !== null && d <= buyer.window_days) {
@@ -113,9 +113,19 @@ export function scoreCompany(c, product, buyer, today = Date.now()) {
   return { total, timing, parts, reasons, signal_ids: used, qualifies: timing > 0 && (!buyer.require_hiring || parts.hiring > 0) };
 }
 
+// Shell entities (holdcos, LLC vehicles, acquisition corps) and rounds with almost nothing sold
+// are noise for a prospect list, so they never rank.
+const SHELL_NAME = /\b(holdco|holding|holdings|opco|ltd liability|llc|acquisition|investco|parent|spv|foundation)\b/i;
+export function isShell(c) { return SHELL_NAME.test(c.name || ""); }
+export function isTinyRaise(s) {
+  const m = /^Raised \$([\d,.]+)M/.exec(s.title || "");
+  return !!m && parseFloat(m[1].replace(/,/g, "")) < 0.5;
+}
+
 export function rankAll(companies, product, buyer, today = Date.now()) {
   const rows = [];
   for (const c of companies) {
+    if (isShell(c)) continue;
     const s = scoreCompany(c, product, buyer, today);
     if (s.qualifies) rows.push({ c, s });
   }

@@ -1,24 +1,24 @@
 {
  "workflow": "collect-signals",
  "status": "success",
- "finished_at": "2026-12-21T19:53:47+00:00",
+ "finished_at": "2026-12-22T17:42:32+00:00",
  "days": "5",
- "run_url": "https://github.com/arjuna2204/gtm-agent/actions/runs/50885041535",
+ "run_url": "https://github.com/arjuna2204/gtm-agent/actions/runs/51125086493",
  "log_tail": [
   "....................",
   "----------------------------------------------------------------------",
-  "Ran 20 tests in 0.008s",
+  "Ran 20 tests in 0.009s",
   "",
   "OK",
+  "  index 2026-12-21: 197 Form D filings",
   "  index 2026-12-18: 200 Form D filings",
   "  index 2026-12-17: 255 Form D filings",
   "  index 2026-12-16: 213 Form D filings",
   "  index 2026-12-15: 188 Form D filings",
-  "  index 2026-12-14: 238 Form D filings",
-  "Form D: 1094 filings scanned, 111 operating companies kept, 0 new raise signals",
-  "Job boards: 189 seed boards polled, 0 new boards found for Form D companies, 29 new hiring signals",
-  "News: 150 companies checked, 20 new finance-leader signals",
-  "{\"run_at\": \"2026-12-21\", \"seconds\": 114, \"companies\": 676, \"companies_with_signals\": 656, \"signals\": {\"raise\": 497, \"hiring\": 2662, \"leader\": 303}}",
-  "Exported 656 companies (1373 KB) to site/gtm/data/app.json"
+  "Form D: 1053 filings scanned, 118 operating companies kept, 26 new raise signals",
+  "Job boards: 189 seed boards polled, 2 new boards found for Form D companies, 68 new hiring signals",
+  "News: 150 companies checked, 0 new finance-leader signals",
+  "{\"run_at\": \"2026-12-22\", \"seconds\": 327, \"companies\": 702, \"companies_with_signals\": 682, \"signals\": {\"raise\": 523, \"hiring\": 2730, \"leader\": 303}}",
+  "Exported 682 companies (1388 KB) to site/gtm/data/app.json"
  ]
 }

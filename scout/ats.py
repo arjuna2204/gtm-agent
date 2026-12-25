@@ -5,6 +5,7 @@ finance stack: the moment it buys spend, AP and accounting tools.
 """
 import re
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 
 from ._ats_parsers import PARSERS, board_url
 from .net import http_get_json
@@ -110,6 +111,18 @@ def fetch_board(ats, slug, company):
     return True, PARSERS[ats](data, company, slug)
 
 
+def fetch_boards(rows):
+    """Fetch watchlist boards; results come back in the same order. Each job-board service has its own
+    queue and gets one request after another; the three queues run side by side."""
+    queues = {ats: ThreadPoolExecutor(1) for ats in ATS_LIST}
+    try:
+        jobs = [queues[r["ats"]].submit(fetch_board, r["ats"], r["slug"], r["company"]) for r in rows]
+        return [j.result() for j in jobs]
+    finally:
+        for q in queues.values():
+            q.shutdown()
+
+
 def candidate_slugs(name, strict=False):
     """Likely board slugs for a company name. strict=True (used for Form D legal names)
     skips the risky first-word-only guess, which causes false matches like 'atlas'."""
@@ -197,11 +210,10 @@ def record_board(store, cid, ats, slug, jobs, today_iso):
 def collect(store, seed_rows, max_detect=150, today_iso="", log=print):
     """Poll boards for seed companies (known boards) and detect boards for Form D companies."""
     polled = detected = new = 0
-    for r in seed_rows:
-        if r.get("status", "ok") not in ("ok", "") or r.get("ats") not in ATS_LIST:
-            continue
+    seeds = [r for r in seed_rows if r.get("status", "ok") in ("ok", "") and r.get("ats") in ATS_LIST]
+    boards = fetch_boards(seeds)
+    for r, (ok, jobs) in zip(seeds, boards):
         c = store.upsert_company(r["company"], source="watchlist")
-        ok, jobs = fetch_board(r["ats"], r["slug"], r["company"])
         if not ok:
             continue
         polled += 1

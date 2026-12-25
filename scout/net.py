@@ -1,4 +1,5 @@
 """HTTP helpers (stdlib only). Adapted from job-agent/finder.py."""
+import gzip
 import html
 import json
 import os
@@ -25,15 +26,23 @@ def _ssl_context():
 SSL_CTX = _ssl_context()
 
 
+def _read(r, max_bytes):
+    """Body text up to max_bytes (measured after decompression)."""
+    if (r.headers.get("Content-Encoding") or "").lower() == "gzip":
+        with gzip.GzipFile(fileobj=r) as z:
+            return z.read(max_bytes).decode("utf-8", errors="replace")
+    return r.read(max_bytes).decode("utf-8", errors="replace")
+
+
 def http_get(url, headers=None, timeout=20, retries=2, ua=WEB_UA, max_bytes=5_000_000):
     """Return (status, text). status 0 = network error."""
-    hdrs = {"User-Agent": ua, "Accept-Encoding": "identity"}
+    hdrs = {"User-Agent": ua, "Accept-Encoding": "gzip"}
     hdrs.update(headers or {})
     for attempt in range(retries + 1):
         try:
             req = urllib.request.Request(url, headers=hdrs)
             with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as r:
-                return r.status, r.read(max_bytes).decode("utf-8", errors="replace")
+                return r.status, _read(r, max_bytes)
         except urllib.error.HTTPError as e:
             if e.code in (429, 503) and attempt < retries:
                 time.sleep(3 * (attempt + 1))

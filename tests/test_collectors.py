@@ -1,10 +1,14 @@
+import gzip
+import io
 import tempfile
+import threading
+import time
 import unittest
 from datetime import date
 from pathlib import Path
 from unittest import mock
 
-from scout import ats, formd, news
+from scout import ats, formd, net, news
 from scout.store import Store, clean_name, company_id
 
 FX = Path(__file__).parent / "fixtures"
@@ -137,6 +141,44 @@ class TestStore(unittest.TestCase):
         self.assertEqual(clean_name("Ledgerly, Inc."), "Ledgerly")
         self.assertEqual(clean_name("Acme Co., LLC"), "Acme")
         self.assertEqual(company_id("Brex Inc."), "brex")
+
+
+
+class TestNet(unittest.TestCase):
+    def test_reads_gzip_and_caps_size(self):
+        class R(io.BytesIO):
+            status, headers = 200, {"Content-Encoding": "gzip"}
+        for cap, want in ((100, "hello"), (3, "hel")):
+            with mock.patch("urllib.request.urlopen", return_value=R(gzip.compress(b"hello"))):
+                self.assertEqual(net.http_get("https://x.test", max_bytes=cap), (200, want))
+
+    def test_each_job_board_service_gets_one_request_at_a_time(self):
+        active, peak, guard = {}, {}, threading.Lock()
+
+        def fake(ats_name, slug, company):
+            with guard:
+                active[ats_name] = active.get(ats_name, 0) + 1
+                peak[ats_name] = max(peak.get(ats_name, 0), active[ats_name])
+                peak["all"] = max(peak.get("all", 0), sum(active.values()))
+            time.sleep(0.005)
+            with guard:
+                active[ats_name] -= 1
+            return True, []
+        rows = [{"company": f"c{i}", "ats": a, "slug": f"s{i}"} for i in range(8) for a in ats.ATS_LIST]
+        with mock.patch.object(ats, "fetch_board", side_effect=fake):
+            self.assertEqual(len(ats.fetch_boards(rows)), 24)
+        self.assertEqual([peak[a] for a in ats.ATS_LIST], [1, 1, 1])
+        self.assertGreater(peak["all"], 1)
+
+    def test_boards_recorded_against_the_right_company(self):
+        rows = [{"company": n, "ats": "ashby", "slug": n.lower(), "status": "ok"} for n in ("Aa", "Bb", "Cc")]
+        def fake(a, slug, company):
+            time.sleep({"aa": .03, "bb": .01}.get(slug, 0))
+            return True, [{"id": f"ashby:{slug}:1", "title": "Controller", "url": "https://x/" + slug, "location": "NY", "department": "", "posted": ""}]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(ats, "fetch_board", side_effect=fake):
+            s = Store(d)
+            ats.collect(s, rows, today_iso="2026-12-01", log=lambda *_: None)
+            self.assertEqual({x["company_id"]: x["source_url"] for x in s.signals.values()}, {k: "https://x/" + k for k in ("aa", "bb", "cc")})
 
 
 if __name__ == "__main__":

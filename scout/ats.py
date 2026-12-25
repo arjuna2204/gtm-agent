@@ -12,7 +12,6 @@ from .net import http_get_json
 from .store import clean_name
 
 ATS_LIST = ("ashby", "greenhouse", "lever")
-WORKERS = 8  # boards fetched side by side; results are recorded in list order
 
 # Roles that mean "a finance function is being built or rebuilt" (strongest signal).
 STACK_ROLES = re.compile(
@@ -112,6 +111,18 @@ def fetch_board(ats, slug, company):
     return True, PARSERS[ats](data, company, slug)
 
 
+def fetch_boards(rows):
+    """Fetch watchlist boards; results come back in the same order. Each job-board service has its own
+    queue and gets one request after another; the three queues run side by side."""
+    queues = {ats: ThreadPoolExecutor(1) for ats in ATS_LIST}
+    try:
+        jobs = [queues[r["ats"]].submit(fetch_board, r["ats"], r["slug"], r["company"]) for r in rows]
+        return [j.result() for j in jobs]
+    finally:
+        for q in queues.values():
+            q.shutdown()
+
+
 def candidate_slugs(name, strict=False):
     """Likely board slugs for a company name. strict=True (used for Form D legal names)
     skips the risky first-word-only guess, which causes false matches like 'atlas'."""
@@ -200,8 +211,7 @@ def collect(store, seed_rows, max_detect=150, today_iso="", log=print):
     """Poll boards for seed companies (known boards) and detect boards for Form D companies."""
     polled = detected = new = 0
     seeds = [r for r in seed_rows if r.get("status", "ok") in ("ok", "") and r.get("ats") in ATS_LIST]
-    with ThreadPoolExecutor(WORKERS) as ex:
-        boards = list(ex.map(lambda r: fetch_board(r["ats"], r["slug"], r["company"]), seeds))
+    boards = fetch_boards(seeds)
     for r, (ok, jobs) in zip(seeds, boards):
         c = store.upsert_company(r["company"], source="watchlist")
         if not ok:
@@ -210,11 +220,9 @@ def collect(store, seed_rows, max_detect=150, today_iso="", log=print):
         _s, _f, n = record_board(store, c["id"], r["ats"], r["slug"], jobs, today_iso)
         new += n
     todo = [c for c in store.companies.values() if "formd" in c["sources"] and not c.get("ats_checked")]
-    todo = todo[:max_detect]
-    with ThreadPoolExecutor(WORKERS) as ex:
-        boards = list(ex.map(lambda c: detect_board(c.get("legal_name") or c["name"], strict=True), todo))
-    for c, found in zip(todo, boards):
+    for c in todo[:max_detect]:
         c["ats_checked"] = today_iso
+        found = detect_board(c.get("legal_name") or c["name"], strict=True)
         if not found:
             continue
         ats, slug, jobs = found

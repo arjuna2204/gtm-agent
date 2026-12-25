@@ -1,13 +1,12 @@
 import gzip
 import io
 import tempfile
+import threading
 import time
 import unittest
 from datetime import date
 from pathlib import Path
 from unittest import mock
-
-from concurrent.futures import ThreadPoolExecutor
 
 from scout import ats, formd, net, news
 from scout.store import Store, clean_name, company_id
@@ -153,12 +152,23 @@ class TestNet(unittest.TestCase):
             with mock.patch("urllib.request.urlopen", return_value=R(gzip.compress(b"hello"))):
                 self.assertEqual(net.http_get("https://x.test", max_bytes=cap), (200, want))
 
-    def test_sec_rate_limit_holds_across_threads(self):
-        at = []
-        with mock.patch.object(net, "http_get", side_effect=lambda *a, **k: at.append(time.monotonic()) or (200, "")):
-            with ThreadPoolExecutor(6) as ex:
-                list(ex.map(net.sec_get, ["u"] * 8))
-        self.assertGreaterEqual(max(at) - min(at), 0.12 * 7 - 0.03)  # under 10 requests a second
+    def test_each_job_board_service_gets_one_request_at_a_time(self):
+        active, peak, guard = {}, {}, threading.Lock()
+
+        def fake(ats_name, slug, company):
+            with guard:
+                active[ats_name] = active.get(ats_name, 0) + 1
+                peak[ats_name] = max(peak.get(ats_name, 0), active[ats_name])
+                peak["all"] = max(peak.get("all", 0), sum(active.values()))
+            time.sleep(0.005)
+            with guard:
+                active[ats_name] -= 1
+            return True, []
+        rows = [{"company": f"c{i}", "ats": a, "slug": f"s{i}"} for i in range(8) for a in ats.ATS_LIST]
+        with mock.patch.object(ats, "fetch_board", side_effect=fake):
+            self.assertEqual(len(ats.fetch_boards(rows)), 24)
+        self.assertEqual([peak[a] for a in ats.ATS_LIST], [1, 1, 1])
+        self.assertGreater(peak["all"], 1)
 
     def test_boards_recorded_against_the_right_company(self):
         rows = [{"company": n, "ats": "ashby", "slug": n.lower(), "status": "ok"} for n in ("Aa", "Bb", "Cc")]

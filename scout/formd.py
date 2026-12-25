@@ -10,7 +10,6 @@ offering (a fundraise). It is free, structured, and public: the best free "just 
 """
 import re
 import xml.etree.ElementTree as ET
-from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 
 from .net import sec_get
@@ -132,16 +131,6 @@ def stage_from_amount(amount):
     return "Series C+"
 
 
-def _fetch_docs(filings, batch=24):
-    """Yield (filing, status, xml) in order, fetching a batch at a time. sec_get paces the requests."""
-    with ThreadPoolExecutor(6) as ex:
-        for i in range(0, len(filings), batch):
-            part = filings[i:i + batch]
-            urls = [DOC_URL.format(cik=f["cik"], acc=f["accession"].replace("-", "")) for f in part]
-            for f, (status, xml_text) in zip(part, ex.map(lambda u: sec_get(u), urls)):
-                yield f, status, xml_text
-
-
 def collect(store, days=7, end=None, limit=400, log=print):
     """Pull Form D filings for the last `days` business days into the store."""
     end = end or date.today()
@@ -162,12 +151,13 @@ def collect(store, days=7, end=None, limit=400, log=print):
         filings.extend(rows)
 
     kept = new = 0
-    # skip obvious funds before spending a request
-    todo = [f for f in filings[:limit * 3] if not FUND_NAME_RE.search(f["company"])]
-    for f, status, xml_text in _fetch_docs(todo):
+    for f in filings[:limit * 3]:
         if kept >= limit:
             break
+        if FUND_NAME_RE.search(f["company"]):
+            continue  # skip obvious funds before spending a request
         acc = f["accession"].replace("-", "")
+        status, xml_text = sec_get(DOC_URL.format(cik=f["cik"], acc=acc))
         if status != 200:
             continue
         try:

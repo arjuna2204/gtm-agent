@@ -5,7 +5,6 @@ import json
 import os
 import re
 import ssl
-import threading
 import time
 import urllib.error
 import urllib.request
@@ -65,16 +64,15 @@ def http_get_json(url, **kw):
         return status, None
 
 
-_sec_lock = threading.Lock()
-_next_sec = [0.0]
+_last_sec = [0.0]
 
 
 def sec_get(url):
-    """SEC fair-access: <=10 requests/second with a declared User-Agent, across all threads."""
-    with _sec_lock:
-        start = max(time.monotonic(), _next_sec[0])
-        _next_sec[0] = start + 0.12
-    time.sleep(max(0.0, start - time.monotonic()))
+    """SEC fair-access: <=10 requests/second with a declared User-Agent."""
+    wait = 0.12 - (time.time() - _last_sec[0])
+    if wait > 0:
+        time.sleep(wait)
+    _last_sec[0] = time.time()
     return http_get(url, ua=SEC_UA, headers={"Accept": "*/*"})
 
 

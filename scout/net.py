@@ -1,9 +1,11 @@
 """HTTP helpers (stdlib only). Adapted from job-agent/finder.py."""
+import gzip
 import html
 import json
 import os
 import re
 import ssl
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -25,15 +27,23 @@ def _ssl_context():
 SSL_CTX = _ssl_context()
 
 
+def _read(r, max_bytes):
+    """Body text up to max_bytes (measured after decompression)."""
+    if (r.headers.get("Content-Encoding") or "").lower() == "gzip":
+        with gzip.GzipFile(fileobj=r) as z:
+            return z.read(max_bytes).decode("utf-8", errors="replace")
+    return r.read(max_bytes).decode("utf-8", errors="replace")
+
+
 def http_get(url, headers=None, timeout=20, retries=2, ua=WEB_UA, max_bytes=5_000_000):
     """Return (status, text). status 0 = network error."""
-    hdrs = {"User-Agent": ua, "Accept-Encoding": "identity"}
+    hdrs = {"User-Agent": ua, "Accept-Encoding": "gzip"}
     hdrs.update(headers or {})
     for attempt in range(retries + 1):
         try:
             req = urllib.request.Request(url, headers=hdrs)
             with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as r:
-                return r.status, r.read(max_bytes).decode("utf-8", errors="replace")
+                return r.status, _read(r, max_bytes)
         except urllib.error.HTTPError as e:
             if e.code in (429, 503) and attempt < retries:
                 time.sleep(3 * (attempt + 1))
@@ -55,15 +65,16 @@ def http_get_json(url, **kw):
         return status, None
 
 
-_last_sec = [0.0]
+_sec_lock = threading.Lock()
+_next_sec = [0.0]
 
 
 def sec_get(url):
-    """SEC fair-access: <=10 requests/second with a declared User-Agent."""
-    wait = 0.12 - (time.time() - _last_sec[0])
-    if wait > 0:
-        time.sleep(wait)
-    _last_sec[0] = time.time()
+    """SEC fair-access: <=10 requests/second with a declared User-Agent, across all threads."""
+    with _sec_lock:
+        start = max(time.monotonic(), _next_sec[0])
+        _next_sec[0] = start + 0.12
+    time.sleep(max(0.0, start - time.monotonic()))
     return http_get(url, ua=SEC_UA, headers={"Accept": "*/*"})
 
 

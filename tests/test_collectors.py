@@ -1,10 +1,15 @@
+import gzip
+import io
 import tempfile
+import time
 import unittest
 from datetime import date
 from pathlib import Path
 from unittest import mock
 
-from scout import ats, formd, news
+from concurrent.futures import ThreadPoolExecutor
+
+from scout import ats, formd, net, news
 from scout.store import Store, clean_name, company_id
 
 FX = Path(__file__).parent / "fixtures"
@@ -137,6 +142,33 @@ class TestStore(unittest.TestCase):
         self.assertEqual(clean_name("Ledgerly, Inc."), "Ledgerly")
         self.assertEqual(clean_name("Acme Co., LLC"), "Acme")
         self.assertEqual(company_id("Brex Inc."), "brex")
+
+
+
+class TestNet(unittest.TestCase):
+    def test_reads_gzip_and_caps_size(self):
+        class R(io.BytesIO):
+            status, headers = 200, {"Content-Encoding": "gzip"}
+        for cap, want in ((100, "hello"), (3, "hel")):
+            with mock.patch("urllib.request.urlopen", return_value=R(gzip.compress(b"hello"))):
+                self.assertEqual(net.http_get("https://x.test", max_bytes=cap), (200, want))
+
+    def test_sec_rate_limit_holds_across_threads(self):
+        at = []
+        with mock.patch.object(net, "http_get", side_effect=lambda *a, **k: at.append(time.monotonic()) or (200, "")):
+            with ThreadPoolExecutor(6) as ex:
+                list(ex.map(net.sec_get, ["u"] * 8))
+        self.assertGreaterEqual(max(at) - min(at), 0.12 * 7 - 0.03)  # under 10 requests a second
+
+    def test_boards_recorded_against_the_right_company(self):
+        rows = [{"company": n, "ats": "ashby", "slug": n.lower(), "status": "ok"} for n in ("Aa", "Bb", "Cc")]
+        def fake(a, slug, company):
+            time.sleep({"aa": .03, "bb": .01}.get(slug, 0))
+            return True, [{"id": f"ashby:{slug}:1", "title": "Controller", "url": "https://x/" + slug, "location": "NY", "department": "", "posted": ""}]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(ats, "fetch_board", side_effect=fake):
+            s = Store(d)
+            ats.collect(s, rows, today_iso="2026-12-01", log=lambda *_: None)
+            self.assertEqual({x["company_id"]: x["source_url"] for x in s.signals.values()}, {k: "https://x/" + k for k in ("aa", "bb", "cc")})
 
 
 if __name__ == "__main__":

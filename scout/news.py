@@ -7,6 +7,7 @@ import email.utils
 import re
 import urllib.parse
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 
 from .net import http_get
@@ -63,9 +64,10 @@ def collect(store, max_companies=150, log=print):
     todo = sorted((c for c in store.companies.values() if c["id"] in with_sig),
                   key=lambda c: c.get("news_checked", ""))[:max_companies]
     new = 0
-    for c in todo:
+    with ThreadPoolExecutor(4) as ex:  # gentle on Google News
+        pages = list(ex.map(lambda c: http_get(query_url(c["name"])), todo))
+    for c, (status, body) in zip(todo, pages):
         c["news_checked"] = date.today().isoformat()
-        status, body = http_get(query_url(c["name"]))
         if status != 200 or not body:
             continue
         try:

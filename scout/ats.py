@@ -5,12 +5,14 @@ finance stack: the moment it buys spend, AP and accounting tools.
 """
 import re
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 
 from ._ats_parsers import PARSERS, board_url
 from .net import http_get_json
 from .store import clean_name
 
 ATS_LIST = ("ashby", "greenhouse", "lever")
+WORKERS = 8  # boards fetched side by side; results are recorded in list order
 
 # Roles that mean "a finance function is being built or rebuilt" (strongest signal).
 STACK_ROLES = re.compile(
@@ -197,20 +199,22 @@ def record_board(store, cid, ats, slug, jobs, today_iso):
 def collect(store, seed_rows, max_detect=150, today_iso="", log=print):
     """Poll boards for seed companies (known boards) and detect boards for Form D companies."""
     polled = detected = new = 0
-    for r in seed_rows:
-        if r.get("status", "ok") not in ("ok", "") or r.get("ats") not in ATS_LIST:
-            continue
+    seeds = [r for r in seed_rows if r.get("status", "ok") in ("ok", "") and r.get("ats") in ATS_LIST]
+    with ThreadPoolExecutor(WORKERS) as ex:
+        boards = list(ex.map(lambda r: fetch_board(r["ats"], r["slug"], r["company"]), seeds))
+    for r, (ok, jobs) in zip(seeds, boards):
         c = store.upsert_company(r["company"], source="watchlist")
-        ok, jobs = fetch_board(r["ats"], r["slug"], r["company"])
         if not ok:
             continue
         polled += 1
         _s, _f, n = record_board(store, c["id"], r["ats"], r["slug"], jobs, today_iso)
         new += n
     todo = [c for c in store.companies.values() if "formd" in c["sources"] and not c.get("ats_checked")]
-    for c in todo[:max_detect]:
+    todo = todo[:max_detect]
+    with ThreadPoolExecutor(WORKERS) as ex:
+        boards = list(ex.map(lambda c: detect_board(c.get("legal_name") or c["name"], strict=True), todo))
+    for c, found in zip(todo, boards):
         c["ats_checked"] = today_iso
-        found = detect_board(c.get("legal_name") or c["name"], strict=True)
         if not found:
             continue
         ats, slug, jobs = found

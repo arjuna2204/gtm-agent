@@ -12,12 +12,14 @@ import re
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from .store import DATA, now_iso
 
 API = "https://api.anthropic.com/v1/messages"
 FAST = os.environ.get("SCOUT_FAST_MODEL", "claude-haiku-5-5")
 WRITER = os.environ.get("SCOUT_WRITER_MODEL", "claude-sonnet-5-5")
+WORKERS = 5  # Claude calls made side by side
 BANNED = ["i hope this finds you well", "i hope this email finds you", "touch base", "circle back", "synergy",
           "just checking in", "quick question"]
 
@@ -67,15 +69,22 @@ LEADER_SYSTEM = ("You check news headlines for a sales research tool. Answer onl
 
 def confirm_leaders(store, usage, log=print):
     todo = [s for s in store.signals.values() if s["type"] == "leader" and s["data"].get("needs_check")]
-    for s in todo:
+
+    def ask(s):
         c = store.companies.get(s["company_id"], {})
         user = (f"Company: {c.get('name')} (location: {c.get('city') or ''} {c.get('state') or ''}, "
                 f"industry: {c.get('industry') or 'unknown'})\nHeadline: {s['title']}\n"
                 'Return {"confirmed": true|false, "person": "name or empty", "role": "title or empty"}')
         try:
-            ans = extract_json(call_claude(FAST, LEADER_SYSTEM, user, 200, usage))
+            return extract_json(call_claude(FAST, LEADER_SYSTEM, user, 200, usage))
         except (ClaudeError, ValueError) as e:
-            log(f"  leader check failed for {s['id']}: {e}")
+            return e
+
+    with ThreadPoolExecutor(WORKERS) as ex:
+        answers = list(ex.map(ask, todo))
+    for s, ans in zip(todo, answers):
+        if isinstance(ans, Exception):
+            log(f"  leader check failed for {s['id']}: {ans}")
             continue
         s["data"].update({"confirmed": bool(ans.get("confirmed")), "person": ans.get("person", ""),
                           "role": ans.get("role", ""), "needs_check": False})
@@ -142,38 +151,50 @@ def check_citations(draft, valid_ids):
     return clean, dropped
 
 
+def _draft(c, sigs, row, profile, usage):
+    """One account's checked write-up: (clean, dropped), or the error that stopped it."""
+    prompt = account_prompt(c, sigs, row, profile)
+    try:
+        for attempt in range(3):  # retry when the model's JSON doesn't parse
+            raw = call_claude(WRITER, WRITER_SYSTEM, prompt, 2000, usage)
+            try:
+                return check_citations(extract_json(raw), {s["id"] for s in sigs})
+            except (ValueError, json.JSONDecodeError):
+                if attempt == 2:
+                    raise
+                prompt = account_prompt(c, sigs, row, profile) + (
+                    "\n\nIMPORTANT: your previous answer was not valid JSON. Return ONLY the JSON object. "
+                    "Escape any double quotes inside strings as \\\" and use \\n for line breaks.")
+    except (ClaudeError, ValueError, json.JSONDecodeError) as e:
+        return e
+
+
 def write_top(store, scores, profile, top=100, usage=None, log=print):
     path = DATA / "writeups.json"
     existing = json.loads(path.read_text()) if path.exists() else {}
     out, total_dropped, written = {}, 0, 0
-    for row in scores[:top]:
-        cid = row["company_id"]
-        sigs = [store.signals[i] for i in row["signal_ids"] if i in store.signals]
-        sig_key = ",".join(sorted(row["signal_ids"]))
-        prev = existing.get(cid)
-        if prev and prev.get("signal_key") == sig_key:
+    rows = []  # (company id, signal key, last week's write-up, pending draft or None)
+    with ThreadPoolExecutor(WORKERS) as ex:
+        for row in scores[:top]:
+            cid = row["company_id"]
+            sig_key = ",".join(sorted(row["signal_ids"]))
+            prev = existing.get(cid)
+            job = None
+            if not (prev and prev.get("signal_key") == sig_key):
+                sigs = [store.signals[i] for i in row["signal_ids"] if i in store.signals]
+                job = ex.submit(_draft, store.companies[cid], sigs, row, profile, usage)
+            rows.append((cid, sig_key, prev, job))
+    for cid, sig_key, prev, job in rows:
+        if job is None:
             out[cid] = prev  # nothing new: keep last week's write-up, save the API call
             continue
-        c = store.companies[cid]
-        try:
-            clean, dropped = None, 0
-            prompt = account_prompt(c, sigs, row, profile)
-            for attempt in range(3):  # retry when the model's JSON doesn't parse
-                raw = call_claude(WRITER, WRITER_SYSTEM, prompt, 2000, usage)
-                try:
-                    clean, dropped = check_citations(extract_json(raw), {s["id"] for s in sigs})
-                    break
-                except (ValueError, json.JSONDecodeError):
-                    if attempt == 2:
-                        raise
-                    prompt = account_prompt(c, sigs, row, profile) + (
-                        "\n\nIMPORTANT: your previous answer was not valid JSON. Return ONLY the JSON object. "
-                        "Escape any double quotes inside strings as \\\" and use \\n for line breaks.")
-        except (ClaudeError, ValueError, json.JSONDecodeError) as e:
-            log(f"  write-up failed for {cid}: {e}")
+        res = job.result()
+        if isinstance(res, Exception):
+            log(f"  write-up failed for {cid}: {res}")
             if prev:
                 out[cid] = prev
             continue
+        clean, dropped = res
         total_dropped += dropped
         if not clean["why_now"] or not clean["emails"]:
             log(f"  {cid}: write-up rejected by citation check")

@@ -27,7 +27,7 @@
   "industry": "Other",
   "legal_name": "3D-P3 LLC",
   "name": "3D-P3",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -102,14 +102,14 @@
   "industry": "Other",
   "legal_name": "Ability.AI Inc.",
   "name": "Ability.AI",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
   ],
   "stage_est": "Seed",
   "state": "DE",
-  "updated": "2026-12-25T17:17:15+00:00",
+  "updated": "2026-12-26T16:31:09+00:00",
   "year_of_inc": "2023"
  },
  "acclaim-software": {
@@ -171,7 +171,7 @@
    "marketing": 2,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:45+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "active-membranes": {
   "ats_checked": "2026-12-19",
@@ -201,7 +201,7 @@
   "industry": "Biotechnology",
   "legal_name": "Adara Therapeutics, LLC",
   "name": "Adara Therapeutics",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -242,7 +242,7 @@
    "sales": 9,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:53+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "addition-wealth": {
   "ats": "lever",
@@ -267,7 +267,7 @@
   "team_counts": {
    "engineering": 1
   },
-  "updated": "2026-12-25T17:17:51+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "adenocyte": {
   "ats_checked": "2026-12-15",
@@ -278,7 +278,7 @@
   "industry": "Biotechnology",
   "legal_name": "ADENOCYTE INC.",
   "name": "ADENOCYTE",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -338,7 +338,7 @@
    "sales": 3,
    "security_it": 20
   },
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "after-services": {
   "ats_checked": "2026-11-27",
@@ -402,7 +402,7 @@
   "sources": [
    "watchlist"
   ],
-  "updated": "2026-12-25T17:17:43+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "aistrike": {
   "ats_checked": "2026-12-04",
@@ -432,7 +432,7 @@
   "industry": "Pharmaceuticals",
   "legal_name": "AJNA BioSciences PBC",
   "name": "AJNA BioSciences",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -450,7 +450,7 @@
   "industry": "Other Technology",
   "legal_name": "Alita Technologies, Inc.",
   "name": "Alita Technologies",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -469,7 +469,7 @@
   "industry": "Other",
   "legal_name": "All Power Labs, Inc.",
   "name": "All Power Labs",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -505,7 +505,7 @@
    "marketing": 4,
    "sales": 4
   },
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "alljoined": {
   "ats": "ashby",
@@ -564,7 +564,7 @@
    "sales": 7,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:37+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "alpaca": {
   "ats": "greenhouse",
@@ -597,7 +597,7 @@
    "sales": 2,
    "security_it": 8
   },
-  "updated": "2026-12-25T17:17:37+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "alphasense": {
   "ats": "greenhouse",
@@ -631,7 +631,7 @@
    "sales": 57,
    "security_it": 10
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "altido-therapeutics": {
   "ats_checked": "2026-11-27",
@@ -682,7 +682,7 @@
    "sales": 6,
    "security_it": 5
   },
-  "updated": "2026-12-25T17:17:36+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "altspot": {
   "ats_checked": "2026-12-17",
@@ -767,7 +767,7 @@
    "operations": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:41+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "andel-co-op": {
   "ats_checked": "2026-12-15",
@@ -778,7 +778,7 @@
   "industry": "Other",
   "legal_name": "Andel Co-op, Inc.",
   "name": "Andel Co-op",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -900,7 +900,7 @@
    "sales": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:57+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "apex-er-iii": {
   "ats_checked": "2026-11-27",
@@ -994,7 +994,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "arca": {
   "ats": "ashby",
@@ -1016,7 +1016,7 @@
    "engineering": 3,
    "marketing": 3
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "arch": {
   "ats": "ashby",
@@ -1039,7 +1039,7 @@
    "engineering": 1,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "archimedes-vascular": {
   "ats_checked": "2026-12-15",
@@ -1050,7 +1050,7 @@
   "industry": "Other Health Care",
   "legal_name": "Archimedes Vascular, Inc.",
   "name": "Archimedes Vascular",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -1069,7 +1069,7 @@
   "industry": "Other Technology",
   "legal_name": "Arena Analytics Inc.",
   "name": "Arena Analytics",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -1104,7 +1104,7 @@
    "people": 2,
    "security_it": 5
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "arrellio": {
   "ats_checked": "2026-12-22",
@@ -1115,14 +1115,14 @@
   "industry": "Other Technology",
   "legal_name": "Arrellio, Inc.",
   "name": "Arrellio",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
   ],
   "stage_est": "Seed",
   "state": "TX",
-  "updated": "2026-12-25T17:17:15+00:00",
+  "updated": "2026-12-26T16:31:09+00:00",
   "year_of_inc": "2023"
  },
  "arriba-foods": {
@@ -1197,7 +1197,7 @@
   ],
   "stage_est": "Seed",
   "state": "IA",
-  "updated": "2026-12-25T17:17:05+00:00"
+  "updated": "2026-12-26T16:30:57+00:00"
  },
  "atomic-invest": {
   "ats": "ashby",
@@ -1225,7 +1225,7 @@
    "operations": 3,
    "people": 1
   },
-  "updated": "2026-12-25T17:17:37+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "atropos-composites": {
   "ats_checked": "2026-12-15",
@@ -1236,7 +1236,7 @@
   "industry": "Manufacturing",
   "legal_name": "Atropos composites, Inc",
   "name": "Atropos composites",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "No Revenues",
   "sources": [
    "formd"
@@ -1273,7 +1273,7 @@
    "legal": 1,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "aunt-flow": {
   "ats_checked": "2026-12-16",
@@ -1302,7 +1302,7 @@
   "industry": "Other Technology",
   "legal_name": "Auraphase Inc.",
   "name": "Auraphase",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "No Revenues",
   "sources": [
    "formd"
@@ -1340,7 +1340,7 @@
   "industry": "Manufacturing",
   "legal_name": "Autofac Industries, Inc.",
   "name": "Autofac Industries",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -1359,14 +1359,14 @@
   "industry": "Other Technology",
   "legal_name": "Avawatz Company, Inc",
   "name": "Avawatz",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "$1 - $1,000,000",
   "sources": [
    "formd"
   ],
   "stage_est": "Series A",
   "state": "TX",
-  "updated": "2026-12-25T17:17:15+00:00"
+  "updated": "2026-12-26T16:31:10+00:00"
  },
  "b-paid": {
   "ats_checked": "2026-12-04",
@@ -1396,7 +1396,7 @@
   "industry": "Other",
   "legal_name": "BAGH-B LLC",
   "name": "BAGH-B",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -1414,7 +1414,7 @@
   "industry": "Other Health Care",
   "legal_name": "Balosmark, Inc.",
   "name": "Balosmark",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -1433,7 +1433,7 @@
   "industry": "Manufacturing",
   "legal_name": "BANIQL CORP.",
   "name": "BANIQL",
-  "news_checked": "2026-12-22",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -1481,7 +1481,7 @@
   "team_counts": {
    "marketing": 1
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "baryons": {
   "ats_checked": "2026-11-27",
@@ -1527,7 +1527,7 @@
    "sales": 5,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:53+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "basking-biosciences": {
   "ats_checked": "2026-12-24",
@@ -1545,7 +1545,7 @@
   ],
   "stage_est": "Series B",
   "state": "NC",
-  "updated": "2026-12-25T17:16:55+00:00"
+  "updated": "2026-12-26T16:30:45+00:00"
  },
  "bath-city-holding": {
   "ats_checked": "2026-12-03",
@@ -1676,7 +1676,7 @@
   ],
   "stage_est": "Series A",
   "state": "VT",
-  "updated": "2026-12-25T17:17:06+00:00"
+  "updated": "2026-12-26T16:30:58+00:00"
  },
  "better-life-health": {
   "ats_checked": "2026-12-16",
@@ -1720,7 +1720,7 @@
    "sales": 2,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:36+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "bicycle-health": {
   "ats": "greenhouse",
@@ -1787,7 +1787,7 @@
   ],
   "stage_est": "Seed",
   "state": "FL",
-  "updated": "2026-12-25T17:16:55+00:00",
+  "updated": "2026-12-26T16:30:45+00:00",
   "year_of_inc": "2026"
  },
  "biodynamik": {
@@ -1861,7 +1861,7 @@
   ],
   "stage_est": "Seed",
   "state": "TX",
-  "updated": "2026-12-25T17:17:16+00:00",
+  "updated": "2026-12-26T16:31:10+00:00",
   "year_of_inc": "2024"
  },
  "bioskryb-genomics": {
@@ -1880,7 +1880,7 @@
   ],
   "stage_est": "Series B",
   "state": "NC",
-  "updated": "2026-12-25T17:17:06+00:00"
+  "updated": "2026-12-26T16:30:59+00:00"
  },
  "black-market-share": {
   "ats_checked": "2026-12-16",
@@ -1942,7 +1942,7 @@
    "engineering": 3,
    "finance": 1
   },
-  "updated": "2026-12-25T17:17:39+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "blinktv": {
   "ats_checked": "2026-12-02",
@@ -1997,7 +1997,7 @@
   ],
   "stage_est": "Seed",
   "state": "CA",
-  "updated": "2026-12-25T17:17:06+00:00",
+  "updated": "2026-12-26T16:30:59+00:00",
   "year_of_inc": "2025"
  },
  "blockworks": {
@@ -2021,7 +2021,7 @@
   "team_counts": {
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "bloom-surgical": {
   "ats_checked": "2026-11-27",
@@ -2095,7 +2095,7 @@
   ],
   "stage_est": "Series A",
   "state": "NJ",
-  "updated": "2026-12-25T17:16:55+00:00",
+  "updated": "2026-12-26T16:30:45+00:00",
   "year_of_inc": "2023"
  },
  "boldhue": {
@@ -2114,7 +2114,7 @@
   ],
   "stage_est": "Seed",
   "state": "ID",
-  "updated": "2026-12-25T17:17:16+00:00"
+  "updated": "2026-12-26T16:31:10+00:00"
  },
  "bolton-septic-parent": {
   "ats_checked": "2026-12-16",
@@ -2217,7 +2217,7 @@
    "sales": 45,
    "security_it": 13
   },
-  "updated": "2026-12-25T17:17:34+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "bridgewater-associates": {
   "ats": "greenhouse",
@@ -2245,7 +2245,7 @@
    "operations": 4,
    "people": 1
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "brightai": {
   "ats": "greenhouse",
@@ -2300,7 +2300,7 @@
    "data": 3,
    "engineering": 5
   },
-  "updated": "2026-12-25T17:17:50+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "brill-neurotech": {
   "ats_checked": "2026-12-02",
@@ -2375,7 +2375,7 @@
   ],
   "stage_est": "Seed",
   "state": "OK",
-  "updated": "2026-12-25T17:17:07+00:00",
+  "updated": "2026-12-26T16:30:59+00:00",
   "year_of_inc": "2022"
  },
  "cadre": {
@@ -2391,7 +2391,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:39+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "cais": {
   "ats": "greenhouse",
@@ -2420,7 +2420,7 @@
    "marketing": 2,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "caladan-bio": {
   "ats_checked": "2026-12-15",
@@ -2471,7 +2471,7 @@
    "people": 2,
    "sales": 13
   },
-  "updated": "2026-12-25T17:17:41+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "capchase": {
   "ats": "ashby",
@@ -2499,7 +2499,7 @@
    "operations": 1,
    "sales": 3
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "capi-money": {
   "first_seen": "2026-11-27T04:43:09+00:00",
@@ -2508,7 +2508,7 @@
   "sources": [
    "watchlist"
   ],
-  "updated": "2026-12-25T17:17:51+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "capital-on-tap": {
   "ats": "greenhouse",
@@ -2538,7 +2538,7 @@
    "sales": 5,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:46+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "carta": {
   "ats": "greenhouse",
@@ -2570,7 +2570,7 @@
    "sales": 8,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:36+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "ccp-vancouver-oak-creek": {
   "ats_checked": "2026-12-15",
@@ -2659,7 +2659,7 @@
    "sales": 10,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "change-agents": {
   "ats_checked": "2026-12-04",
@@ -2711,7 +2711,7 @@
    "sales": 28,
    "security_it": 7
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "chime": {
   "ats": "greenhouse",
@@ -2727,7 +2727,7 @@
    "New York, NY, USA; San Francisco, CA, USA"
   ],
   "name": "Chime",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 75,
   "size_est": "500+",
   "sources": [
@@ -2745,7 +2745,7 @@
    "sales": 1,
    "security_it": 5
   },
-  "updated": "2026-12-25T17:17:42+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "chronograph": {
   "ats": "greenhouse",
@@ -2760,7 +2760,7 @@
    "Singapore"
   ],
   "name": "Chronograph",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 12,
   "size_est": "50-200",
   "sources": [
@@ -2771,7 +2771,7 @@
    "engineering": 1,
    "people": 1
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "cislunar-industries-usa": {
   "ats_checked": "2026-12-05",
@@ -2800,7 +2800,7 @@
   "industry": "Other Technology",
   "legal_name": "City Light Studios, LLC",
   "name": "City Light Studios",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -2819,7 +2819,7 @@
   "industry": "Other Technology",
   "legal_name": "Claria Medical, Inc.",
   "name": "Claria Medical",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -2842,7 +2842,7 @@
    "New York Or Chicago"
   ],
   "name": "Clear Street",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 28,
   "size_est": "200-500",
   "sources": [
@@ -2855,7 +2855,7 @@
    "operations": 2,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "clearone": {
   "ats_checked": "2026-12-02",
@@ -2866,7 +2866,7 @@
   "industry": "Other Technology",
   "legal_name": "CLEARONE INC",
   "name": "CLEARONE",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -2889,7 +2889,7 @@
    "Pune India "
   ],
   "name": "Clearwater Analytics",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 15,
   "size_est": "50-200",
   "sources": [
@@ -2899,7 +2899,7 @@
    "engineering": 7,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "clema": {
   "ats_checked": "2026-12-02",
@@ -2910,7 +2910,7 @@
   "industry": "Other",
   "legal_name": "Clema Inc.",
   "name": "Clema",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -2934,7 +2934,7 @@
    "Remote - USA"
   ],
   "name": "Cleo",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 11,
   "size_est": "50-200",
   "sources": [
@@ -2946,7 +2946,7 @@
    "sales": 4,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:43+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "climate-scale": {
   "ats_checked": "2026-11-27",
@@ -2957,7 +2957,7 @@
   "industry": "Other Technology",
   "legal_name": "Climate Scale Inc.",
   "name": "Climate Scale",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -2976,7 +2976,7 @@
   "industry": "Other",
   "legal_name": "CLUBHOUSE CTV, INC.",
   "name": "CLUBHOUSE CTV",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3024,7 +3024,7 @@
    "people": 1,
    "sales": 6
   },
-  "updated": "2026-12-25T17:17:16+00:00",
+  "updated": "2026-12-26T16:31:10+00:00",
   "year_of_inc": "2023"
  },
  "cognixion": {
@@ -3059,7 +3059,7 @@
    "Hybrid - New York, NY"
   ],
   "name": "Coinbase",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 214,
   "size_est": "500+",
   "sources": [
@@ -3077,7 +3077,7 @@
    "sales": 6,
    "security_it": 14
   },
-  "updated": "2026-12-25T17:17:41+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "coinflow": {
   "ats": "ashby",
@@ -3090,7 +3090,7 @@
    "Europe"
   ],
   "name": "Coinflow",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 16,
   "size_est": "50-200",
   "sources": [
@@ -3103,7 +3103,7 @@
    "operations": 4,
    "sales": 3
   },
-  "updated": "2026-12-25T17:17:46+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "college-sports": {
   "ats_checked": "2026-12-04",
@@ -3114,7 +3114,7 @@
   "industry": "Other",
   "legal_name": "College Sports Company, Inc.",
   "name": "College Sports",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3132,7 +3132,7 @@
   "industry": "Other Technology",
   "legal_name": "Collegiate Sports Connect, Inc.",
   "name": "Collegiate Sports Connect",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3155,7 +3155,7 @@
    "Tashkent, UZ"
   ],
   "name": "Column",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 27,
   "size_est": "200-500",
   "sources": [
@@ -3170,7 +3170,7 @@
    "operations": 2,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:37+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "compact-medical": {
   "ats_checked": "2026-11-27",
@@ -3181,7 +3181,7 @@
   "industry": "Biotechnology",
   "legal_name": "Compact Medical Inc.",
   "name": "Compact Medical",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3201,7 +3201,7 @@
    "Remote"
   ],
   "name": "Compound Planning",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 5,
   "size_est": "under 50",
   "sources": [
@@ -3212,7 +3212,7 @@
    "operations": 1,
    "people": 1
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "concerto-biosciences": {
   "ats_checked": "2026-12-05",
@@ -3241,7 +3241,7 @@
   "industry": "Other Technology",
   "legal_name": "Conduit Security, Inc.",
   "name": "Conduit Security",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3259,7 +3259,7 @@
   "industry": "Other Technology",
   "legal_name": "Consio AI, Inc.",
   "name": "Consio AI",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3304,7 +3304,7 @@
   ],
   "stage_est": "Series B",
   "state": "FL",
-  "updated": "2026-12-25T17:16:56+00:00",
+  "updated": "2026-12-26T16:30:46+00:00",
   "year_of_inc": "2023"
  },
  "convex-research": {
@@ -3334,7 +3334,7 @@
   "industry": "Other",
   "legal_name": "Coral Mountain OpCo LLC",
   "name": "Coral Mountain OpCo",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3353,7 +3353,7 @@
   "industry": "Other Technology",
   "legal_name": "Cornerstone Research Group, LLC",
   "name": "Cornerstone Research Group",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3371,7 +3371,7 @@
   "industry": "Other Health Care",
   "legal_name": "CorVita, Inc.",
   "name": "CorVita",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "No Revenues",
   "sources": [
    "formd"
@@ -3390,7 +3390,7 @@
   "industry": "Other Technology",
   "legal_name": "Cosmoserve Space Inc.",
   "name": "Cosmoserve Space",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3409,7 +3409,7 @@
   "industry": "Other",
   "legal_name": "Counterfact Labs, Inc.",
   "name": "Counterfact Labs",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3435,7 +3435,7 @@
   ],
   "stage_est": "Seed",
   "state": "WY",
-  "updated": "2026-12-25T17:16:56+00:00",
+  "updated": "2026-12-26T16:30:46+00:00",
   "year_of_inc": "2024"
  },
  "crimson-rose": {
@@ -3485,7 +3485,7 @@
   "industry": "Other Technology",
   "legal_name": "Crypto Insights Group Corp.",
   "name": "Crypto Insights Group",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3554,7 +3554,7 @@
    "Remote (US)"
   ],
   "name": "Current",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 5,
   "size_est": "under 50",
   "sources": [
@@ -3564,7 +3564,7 @@
    "marketing": 1,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:42+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "custom-trucks-nw": {
   "ats_checked": "2026-11-27",
@@ -3575,7 +3575,7 @@
   "industry": "Other",
   "legal_name": "Custom Trucks NW, LLC",
   "name": "Custom Trucks NW",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3618,7 +3618,7 @@
    "Remote"
   ],
   "name": "Dandelion Health",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 2,
   "revenue_range": "Decline to Disclose",
   "size_est": "under 50",
@@ -3643,7 +3643,7 @@
    "Germany - Berlin"
   ],
   "name": "Dandy",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 64,
   "size_est": "500+",
   "sources": [
@@ -3656,7 +3656,7 @@
    "operations": 3,
    "sales": 34
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "dash-2-dynamics": {
   "ats": "greenhouse",
@@ -3698,7 +3698,7 @@
    "United States"
   ],
   "name": "Dave",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 8,
   "size_est": "50-200",
   "sources": [
@@ -3709,7 +3709,7 @@
    "engineering": 2,
    "legal": 1
   },
-  "updated": "2026-12-25T17:17:42+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "dealercopilot-ai": {
   "ats_checked": "2026-12-18",
@@ -3743,7 +3743,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "deep-cogito": {
   "ats_checked": "2026-11-27",
@@ -3754,7 +3754,7 @@
   "industry": "Other Technology",
   "legal_name": "Deep Cogito Inc.",
   "name": "Deep Cogito",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3812,7 +3812,7 @@
   "industry": "Other Technology",
   "legal_name": "DeepSigma Inc.",
   "name": "DeepSigma",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "$5,000,001 - $25,000,000",
   "sources": [
    "formd"
@@ -3887,7 +3887,7 @@
   "industry": "Other Technology",
   "legal_name": "DocToMe, Inc.",
   "name": "DocToMe",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -3912,7 +3912,7 @@
   ],
   "stage_est": "Seed",
   "state": "VA",
-  "updated": "2026-12-25T17:17:17+00:00",
+  "updated": "2026-12-26T16:31:11+00:00",
   "year_of_inc": "2026"
  },
  "dotly": {
@@ -3969,7 +3969,7 @@
   ],
   "stage_est": "Series B",
   "state": "CA",
-  "updated": "2026-12-25T17:17:08+00:00"
+  "updated": "2026-12-26T16:31:00+00:00"
  },
  "ducera-partners": {
   "ats": "greenhouse",
@@ -3989,7 +3989,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "dune-research": {
   "ats_checked": "2026-11-27",
@@ -4000,7 +4000,7 @@
   "industry": "Other Technology",
   "legal_name": "Dune Research, Inc.",
   "name": "Dune Research",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4020,7 +4020,7 @@
    "New York City"
   ],
   "name": "Eagle Point Credit",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 8,
   "size_est": "50-200",
   "sources": [
@@ -4031,7 +4031,7 @@
    "people": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "earlysignal-diagnostics": {
   "ats_checked": "2026-12-15",
@@ -4079,7 +4079,7 @@
   "industry": "Other Technology",
   "legal_name": "EARTHX Ltd",
   "name": "EARTHX",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "No Revenues",
   "sources": [
    "formd"
@@ -4103,7 +4103,7 @@
    "Barcelona"
   ],
   "name": "Ebury",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 185,
   "size_est": "500+",
   "sources": [
@@ -4118,7 +4118,7 @@
    "sales": 46,
    "security_it": 10
   },
-  "updated": "2026-12-25T17:17:43+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "ecolectro": {
   "ats_checked": "2026-11-27",
@@ -4129,7 +4129,7 @@
   "industry": "Other Technology",
   "legal_name": "Ecolectro, Inc.",
   "name": "Ecolectro",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4226,7 +4226,7 @@
    "New York City | Boston"
   ],
   "name": "EliseAI",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 120,
   "size_est": "500+",
   "sources": [
@@ -4244,7 +4244,7 @@
    "sales": 21,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "elite-health-systems": {
   "ats_checked": "2026-12-15",
@@ -4297,7 +4297,7 @@
    "Edison, NJ"
   ],
   "name": "Elligint Health",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 1,
   "revenue_range": "Decline to Disclose",
   "size_est": "under 50",
@@ -4377,7 +4377,7 @@
    "London | San Francisco | New York"
   ],
   "name": "Encord",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 33,
   "size_est": "200-500",
   "sources": [
@@ -4391,7 +4391,7 @@
    "sales": 7,
    "security_it": 4
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "endosure": {
   "ats_checked": "2026-11-27",
@@ -4402,7 +4402,7 @@
   "industry": "Other Health Care",
   "legal_name": "EndoSure, Inc.",
   "name": "EndoSure",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4443,7 +4443,7 @@
    "Singapore"
   ],
   "name": "Engineers Gate",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 7,
   "size_est": "50-200",
   "sources": [
@@ -4453,7 +4453,7 @@
    "data": 2,
    "engineering": 3
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "ennabl": {
   "ats_checked": "2026-11-27",
@@ -4464,7 +4464,7 @@
   "industry": "Other Technology",
   "legal_name": "Ennabl, Inc.",
   "name": "Ennabl",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4482,7 +4482,7 @@
   "industry": "Other",
   "legal_name": "EPB II, LLC",
   "name": "EPB II",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4501,7 +4501,7 @@
   "industry": "Other",
   "legal_name": "EPB3, LLC",
   "name": "EPB3",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4520,7 +4520,7 @@
   "industry": "Other",
   "legal_name": "EPB4, LLC",
   "name": "EPB4",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4588,7 +4588,7 @@
   "industry": "Other Technology",
   "legal_name": "Esque Collective, Inc.",
   "name": "Esque Collective",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4636,7 +4636,7 @@
   "team_counts": {
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:45+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "eubiosis-labs": {
   "ats_checked": "2026-12-22",
@@ -4654,7 +4654,7 @@
   ],
   "stage_est": "Series A",
   "state": "CA",
-  "updated": "2026-12-25T17:17:17+00:00",
+  "updated": "2026-12-26T16:31:11+00:00",
   "year_of_inc": "2026"
  },
  "evervault": {
@@ -4668,7 +4668,7 @@
    "New York"
   ],
   "name": "Evervault",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 6,
   "size_est": "50-200",
   "sources": [
@@ -4680,7 +4680,7 @@
    "sales": 2,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:51+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "evon-medics": {
   "ats_checked": "2026-11-28",
@@ -4691,7 +4691,7 @@
   "industry": "Other Health Care",
   "legal_name": "Evon Medics, Inc.",
   "name": "Evon Medics",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4716,7 +4716,7 @@
   ],
   "stage_est": "Series A",
   "state": "AZ",
-  "updated": "2026-12-25T17:16:57+00:00",
+  "updated": "2026-12-26T16:30:47+00:00",
   "year_of_inc": "2026"
  },
  "exa-labs": {
@@ -4735,7 +4735,7 @@
   ],
   "stage_est": "Series C+",
   "state": "CA",
-  "updated": "2026-12-25T17:17:17+00:00"
+  "updated": "2026-12-26T16:31:11+00:00"
  },
  "exponential-platform": {
   "ats_checked": "2026-11-27",
@@ -4746,7 +4746,7 @@
   "industry": "Other Technology",
   "legal_name": "Exponential Platform Inc.",
   "name": "Exponential Platform",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4765,7 +4765,7 @@
   "industry": "Other Health Care",
   "legal_name": "Expora Therapeutics, Inc.",
   "name": "Expora Therapeutics",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4784,7 +4784,7 @@
   "industry": "Other Technology",
   "legal_name": "Extend Enterprises, Inc.",
   "name": "Extend Enterprises",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4802,7 +4802,7 @@
   "industry": "Biotechnology",
   "legal_name": "ExtRNA, Inc.",
   "name": "ExtRNA",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4828,7 +4828,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "fairground-labs": {
   "ats": "ashby",
@@ -4841,7 +4841,7 @@
    "New York City"
   ],
   "name": "Fairground Labs",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 8,
   "size_est": "50-200",
   "sources": [
@@ -4852,7 +4852,7 @@
    "finance": 2,
    "sales": 4
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "fanaty": {
   "ats_checked": "2026-11-27",
@@ -4863,7 +4863,7 @@
   "industry": "Other Technology",
   "legal_name": "Fanaty, Inc",
   "name": "Fanaty",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4918,7 +4918,7 @@
   "industry": "Other",
   "legal_name": "FCRE Tech Park I, LLC",
   "name": "FCRE Tech Park I",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -4937,7 +4937,7 @@
   "industry": "Other Technology",
   "legal_name": "Feedback Technologies, Inc.",
   "name": "Feedback Technologies",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "No Revenues",
   "sources": [
    "formd"
@@ -4961,7 +4961,7 @@
    "New York, NY; San Francisco, CA"
   ],
   "name": "Figure",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 26,
   "size_est": "200-500",
   "sources": [
@@ -4975,7 +4975,7 @@
    "sales": 2,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "filmless-ai": {
   "ats_checked": "2026-12-18",
@@ -5012,7 +5012,7 @@
    "Remote"
   ],
   "name": "Finch Legal",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 30,
   "revenue_range": "Decline to Disclose",
   "size_est": "200-500",
@@ -5038,7 +5038,7 @@
    "San Francisco | Toronto | Vancouver | Orlando | Remote"
   ],
   "name": "Finix",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 23,
   "size_est": "200-500",
   "sources": [
@@ -5053,7 +5053,7 @@
    "sales": 6,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:45+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "firestorm-labs": {
   "ats_checked": "2026-12-15",
@@ -5088,7 +5088,7 @@
    "New York, NY; San Francisco, CA"
   ],
   "name": "Flex",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 47,
   "size_est": "200-500",
   "sources": [
@@ -5105,7 +5105,7 @@
    "sales": 9,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:46+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "flintspark-therapeutics": {
   "ats_checked": "2026-12-03",
@@ -5137,7 +5137,7 @@
    "Remote (US) | Austin, TX | New York City"
   ],
   "name": "Flipturn",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 2,
   "size_est": "under 50",
   "sources": [
@@ -5146,7 +5146,7 @@
   "team_counts": {
    "engineering": 2
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "flo-technology": {
   "ats_checked": "2026-11-27",
@@ -5157,7 +5157,7 @@
   "industry": "Other Technology",
   "legal_name": "Flo Technology Inc",
   "name": "Flo Technology",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -5183,7 +5183,7 @@
   ],
   "stage_est": "Series B",
   "state": "NY",
-  "updated": "2026-12-25T17:17:08+00:00",
+  "updated": "2026-12-26T16:31:01+00:00",
   "year_of_inc": "2026"
  },
  "flourish": {
@@ -5198,7 +5198,7 @@
    "Remote"
   ],
   "name": "Flourish",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 14,
   "size_est": "50-200",
   "sources": [
@@ -5211,7 +5211,7 @@
    "operations": 1,
    "sales": 6
   },
-  "updated": "2026-12-25T17:17:51+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "focus-financial": {
   "ats": "ashby",
@@ -5223,7 +5223,7 @@
    "Remote"
   ],
   "name": "Focus Financial",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 5,
   "size_est": "under 50",
   "sources": [
@@ -5233,7 +5233,7 @@
    "engineering": 2,
    "people": 1
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "fodere": {
   "ats_checked": "2026-12-22",
@@ -5251,7 +5251,7 @@
   ],
   "stage_est": "Series A",
   "state": "FL",
-  "updated": "2026-12-25T17:17:17+00:00",
+  "updated": "2026-12-26T16:31:12+00:00",
   "year_of_inc": "2022"
  },
  "fortitude-gold": {
@@ -5263,7 +5263,7 @@
   "industry": "Other",
   "legal_name": "Fortitude Gold Corp",
   "name": "Fortitude Gold",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "$25,000,001 - $100,000,000",
   "sources": [
    "formd"
@@ -5279,7 +5279,7 @@
   "sources": [
    "watchlist"
   ],
-  "updated": "2026-12-25T17:17:57+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "forus": {
   "ats": "ashby",
@@ -5296,7 +5296,7 @@
    "New York office"
   ],
   "name": "Forus",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 53,
   "revenue_range": "Decline to Disclose",
   "size_est": "200-500",
@@ -5334,7 +5334,7 @@
    "Remote - Ontario | Remote - Alberta, Canada"
   ],
   "name": "Forward Financing",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 18,
   "size_est": "50-200",
   "sources": [
@@ -5347,7 +5347,7 @@
    "sales": 4,
    "security_it": 5
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "fourth-day-broadway": {
   "ats_checked": "2026-11-27",
@@ -5358,7 +5358,7 @@
   "industry": "Other",
   "legal_name": "Fourth Day Broadway LLC",
   "name": "Fourth Day Broadway",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -5394,7 +5394,7 @@
   "sources": [
    "watchlist"
   ],
-  "updated": "2026-12-25T17:17:47+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "freetrade": {
   "ats": "ashby",
@@ -5407,7 +5407,7 @@
    "London "
   ],
   "name": "Freetrade",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 4,
   "size_est": "under 50",
   "sources": [
@@ -5418,7 +5418,7 @@
    "marketing": 1,
    "operations": 1
   },
-  "updated": "2026-12-25T17:17:43+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "friend-analytico": {
   "ats_checked": "2026-12-15",
@@ -5504,7 +5504,7 @@
    "people": 1,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:46+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "fullbor-software": {
   "ats_checked": "2026-12-15",
@@ -5548,7 +5548,7 @@
    "operations": 2,
    "sales": 4
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "fundrise": {
   "ats": "lever",
@@ -5569,7 +5569,7 @@
   "team_counts": {
    "data": 1
   },
-  "updated": "2026-12-25T17:17:37+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "fynancial": {
   "ats_checked": "2026-11-27",
@@ -5688,7 +5688,7 @@
    "operations": 2,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:42+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "general-inference": {
   "ats_checked": "2026-11-27",
@@ -5742,18 +5742,17 @@
   ],
   "name": "Generate Capital",
   "news_checked": "2026-12-22",
-  "open_roles": 8,
+  "open_roles": 7,
   "size_est": "50-200",
   "sources": [
    "watchlist"
   ],
   "team_counts": {
-   "finance": 1,
    "legal": 1,
    "people": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:53+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "gettheshift": {
   "ats_checked": "2026-12-03",
@@ -5827,7 +5826,7 @@
   ],
   "stage_est": "Seed",
   "state": "NY",
-  "updated": "2026-12-25T17:16:57+00:00",
+  "updated": "2026-12-26T16:30:48+00:00",
   "year_of_inc": "2026"
  },
  "goals-finance": {
@@ -5877,7 +5876,7 @@
    "legal": 2,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:42+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "goldfinch-health": {
   "ats_checked": "2026-12-15",
@@ -5913,7 +5912,7 @@
   ],
   "stage_est": "Seed",
   "state": "DE",
-  "updated": "2026-12-25T17:17:18+00:00",
+  "updated": "2026-12-26T16:31:12+00:00",
   "year_of_inc": "2025"
  },
  "gradies": {
@@ -6007,7 +6006,7 @@
   ],
   "stage_est": "Seed",
   "state": "TX",
-  "updated": "2026-12-25T17:17:08+00:00"
+  "updated": "2026-12-26T16:31:01+00:00"
  },
  "grittgene-therapeutics": {
   "ats_checked": "2026-11-27",
@@ -6096,7 +6095,7 @@
    "sales": 9,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "gusto": {
   "ats": "greenhouse",
@@ -6130,7 +6129,7 @@
    "sales": 11,
    "security_it": 5
   },
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "hanover-park": {
   "ats": "ashby",
@@ -6155,7 +6154,7 @@
    "people": 1,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "harbor-opco": {
   "ats_checked": "2026-12-16",
@@ -6211,7 +6210,7 @@
   ],
   "stage_est": "Seed",
   "state": "PA",
-  "updated": "2026-12-25T17:16:57+00:00",
+  "updated": "2026-12-26T16:30:48+00:00",
   "year_of_inc": "2026"
  },
  "healthyish-brands": {
@@ -6268,7 +6267,7 @@
   ],
   "stage_est": "Seed",
   "state": "MI",
-  "updated": "2026-12-25T17:17:09+00:00",
+  "updated": "2026-12-26T16:31:01+00:00",
   "year_of_inc": "2025"
  },
  "hello-soju": {
@@ -6381,7 +6380,7 @@
   ],
   "stage_est": "Seed",
   "state": "HI",
-  "updated": "2026-12-25T17:17:18+00:00",
+  "updated": "2026-12-26T16:31:13+00:00",
   "year_of_inc": "2025"
  },
  "highbeam": {
@@ -6407,7 +6406,7 @@
    "marketing": 2,
    "operations": 1
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "highnote": {
   "ats": "greenhouse",
@@ -6434,7 +6433,7 @@
    "sales": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:45+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "hightechlending": {
   "ats_checked": "2026-12-03",
@@ -6506,7 +6505,7 @@
   ],
   "stage_est": "Series A",
   "state": "CA",
-  "updated": "2026-12-25T17:17:19+00:00"
+  "updated": "2026-12-26T16:31:13+00:00"
  },
  "honeyhive": {
   "ats_checked": "2026-11-27",
@@ -6543,7 +6542,7 @@
   ],
   "stage_est": "Series B",
   "state": "TX",
-  "updated": "2026-12-25T17:17:19+00:00",
+  "updated": "2026-12-26T16:31:13+00:00",
   "year_of_inc": "2026"
  },
  "honorfirst-impact-investments-01-25": {
@@ -6562,7 +6561,7 @@
   ],
   "stage_est": "Series B",
   "state": "TX",
-  "updated": "2026-12-25T17:17:19+00:00",
+  "updated": "2026-12-26T16:31:13+00:00",
   "year_of_inc": "2026"
  },
  "horne-technologies": {
@@ -6581,7 +6580,7 @@
   ],
   "stage_est": "Seed",
   "state": "CO",
-  "updated": "2026-12-25T17:17:09+00:00",
+  "updated": "2026-12-26T16:31:01+00:00",
   "year_of_inc": "2022"
  },
  "hot-steamy": {
@@ -6619,7 +6618,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:57+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "hpt-holdco": {
   "ats_checked": "2026-12-03",
@@ -6649,7 +6648,7 @@
   "industry": "Other Technology",
   "legal_name": "Hudl Communications, Inc.",
   "name": "Hudl Communications",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -6713,7 +6712,7 @@
   ],
   "stage_est": "Series B",
   "state": "CA",
-  "updated": "2026-12-25T17:17:18+00:00",
+  "updated": "2026-12-26T16:31:13+00:00",
   "year_of_inc": "2024"
  },
  "hylio": {
@@ -6750,7 +6749,7 @@
   ],
   "stage_est": "Series C+",
   "state": "MA",
-  "updated": "2026-12-25T17:16:58+00:00"
+  "updated": "2026-12-26T16:30:49+00:00"
  },
  "hypersciences": {
   "ats_checked": "2026-12-15",
@@ -6786,7 +6785,7 @@
   ],
   "stage_est": "Series A",
   "state": "VA",
-  "updated": "2026-12-25T17:16:58+00:00",
+  "updated": "2026-12-26T16:30:49+00:00",
   "year_of_inc": "2022"
  },
  "iconiq": {
@@ -6813,7 +6812,7 @@
    "marketing": 1,
    "people": 1
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "id-dataweb": {
   "ats_checked": "2026-12-03",
@@ -6857,7 +6856,7 @@
    "data": 2,
    "engineering": 4
   },
-  "updated": "2026-12-25T17:17:50+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "illiquid-solutions-group": {
   "ats_checked": "2026-12-03",
@@ -6947,7 +6946,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:37+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "indranet": {
   "ats_checked": "2026-11-27",
@@ -7209,7 +7208,7 @@
    "sales": 2,
    "security_it": 16
   },
-  "updated": "2026-12-25T17:17:50+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "january": {
   "ats": "ashby",
@@ -7236,7 +7235,7 @@
    "sales": 1,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:51+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "jingling-pockets-ltd-liability": {
   "ats_checked": "2026-11-27",
@@ -7288,7 +7287,7 @@
    "sales": 4,
    "security_it": 4
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "kaliber-labs": {
   "ats_checked": "2026-11-27",
@@ -7337,7 +7336,7 @@
    "sales": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "kapitus": {
   "ats": "greenhouse",
@@ -7366,7 +7365,7 @@
    "marketing": 1,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:47+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "kayak-therapeutics": {
   "ats_checked": "2026-12-24",
@@ -7384,7 +7383,7 @@
   ],
   "stage_est": "Series B",
   "state": "TX",
-  "updated": "2026-12-25T17:16:58+00:00",
+  "updated": "2026-12-26T16:30:49+00:00",
   "year_of_inc": "2025"
  },
  "keep-warm": {
@@ -7433,7 +7432,7 @@
   "industry": "Other",
   "legal_name": "Keyz, LLC",
   "name": "Keyz",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -7452,7 +7451,7 @@
   "industry": "Other Technology",
   "legal_name": "Kihana, Inc.",
   "name": "Kihana",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -7471,7 +7470,7 @@
   "industry": "Other Health Care",
   "legal_name": "Klothea Bio, Inc.",
   "name": "Klothea Bio",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -7492,16 +7491,16 @@
   ],
   "name": "Knot",
   "news_checked": "2026-12-25",
-  "open_roles": 2,
+  "open_roles": 3,
   "size_est": "under 50",
   "sources": [
    "watchlist"
   ],
   "team_counts": {
-   "engineering": 1,
+   "engineering": 2,
    "marketing": 1
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "knowrisk": {
   "ats_checked": "2026-11-27",
@@ -7538,7 +7537,7 @@
   ],
   "stage_est": "Seed",
   "state": "PA",
-  "updated": "2026-12-25T17:17:19+00:00",
+  "updated": "2026-12-26T16:31:14+00:00",
   "year_of_inc": "2025"
  },
  "kroll-bond-rating-agency-kbra": {
@@ -7568,7 +7567,7 @@
    "marketing": 1,
    "people": 3
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "kura-oncology": {
   "ats": "greenhouse",
@@ -7658,7 +7657,7 @@
   "team_counts": {
    "marketing": 2
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "land-ledger-group": {
   "ats_checked": "2026-12-04",
@@ -7727,7 +7726,7 @@
    "sales": 34,
    "security_it": 8
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "laxmi-therapeutic-devices": {
   "ats_checked": "2026-12-02",
@@ -7805,7 +7804,7 @@
    "engineering": 1,
    "marketing": 1
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "ledge": {
   "ats": "ashby",
@@ -7829,7 +7828,7 @@
    "engineering": 1,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:41+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "lemfi": {
   "ats": "ashby",
@@ -7858,7 +7857,7 @@
    "marketing": 8,
    "operations": 1
   },
-  "updated": "2026-12-25T17:17:51+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "lendable": {
   "ats": "ashby",
@@ -7891,7 +7890,7 @@
    "sales": 2,
    "security_it": 3
   },
-  "updated": "2026-12-25T17:17:43+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "lhb": {
   "ats_checked": "2026-12-18",
@@ -7936,7 +7935,7 @@
    "sales": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "lincoln-international": {
   "ats": "greenhouse",
@@ -7965,7 +7964,7 @@
    "people": 3,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "lineage-cell-therapeutics": {
   "ats_checked": "2026-11-28",
@@ -8048,7 +8047,7 @@
    "operations": 1,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "linus-biotechnology": {
   "ats_checked": "2026-12-15",
@@ -8085,7 +8084,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "lithic": {
   "ats": "greenhouse",
@@ -8111,7 +8110,7 @@
    "finance": 1,
    "operations": 1
   },
-  "updated": "2026-12-25T17:17:45+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "little-sparrows-technologies": {
   "ats_checked": "2026-12-23",
@@ -8129,7 +8128,7 @@
   ],
   "stage_est": "Seed",
   "state": "MA",
-  "updated": "2026-12-25T17:17:09+00:00"
+  "updated": "2026-12-26T16:31:02+00:00"
  },
  "loancore": {
   "ats": "greenhouse",
@@ -8144,7 +8143,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "locaition-matters": {
   "ats_checked": "2026-12-23",
@@ -8162,7 +8161,7 @@
   ],
   "stage_est": "Seed",
   "state": "TX",
-  "updated": "2026-12-25T17:17:09+00:00",
+  "updated": "2026-12-26T16:31:02+00:00",
   "year_of_inc": "2024"
  },
  "lossless-ltd-liability": {
@@ -8245,7 +8244,7 @@
    "marketing": 2,
    "operations": 4
   },
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "luxolia": {
   "ats_checked": "2026-12-18",
@@ -8386,7 +8385,7 @@
   ],
   "stage_est": "Seed",
   "state": "FL",
-  "updated": "2026-12-25T17:16:59+00:00"
+  "updated": "2026-12-26T16:30:50+00:00"
  },
  "mainstay-healthcare-daytona": {
   "ats_checked": "2026-12-24",
@@ -8404,7 +8403,7 @@
   ],
   "stage_est": "Seed",
   "state": "FL",
-  "updated": "2026-12-25T17:16:59+00:00"
+  "updated": "2026-12-26T16:30:50+00:00"
  },
  "mainstay-healthcare-fountain-south": {
   "ats_checked": "2026-12-24",
@@ -8422,7 +8421,7 @@
   ],
   "stage_est": "Seed",
   "state": "FL",
-  "updated": "2026-12-25T17:16:59+00:00",
+  "updated": "2026-12-26T16:30:50+00:00",
   "year_of_inc": "2024"
  },
  "mainstay-healthcare-hopkins-sc": {
@@ -8441,7 +8440,7 @@
   ],
   "stage_est": "Seed",
   "state": "FL",
-  "updated": "2026-12-25T17:16:59+00:00"
+  "updated": "2026-12-26T16:30:50+00:00"
  },
  "mainstay-healthcare-sunstate-central": {
   "ats_checked": "2026-12-19",
@@ -8535,7 +8534,7 @@
   ],
   "stage_est": "Seed",
   "state": "VA",
-  "updated": "2026-12-25T17:16:59+00:00",
+  "updated": "2026-12-26T16:30:50+00:00",
   "year_of_inc": "2026"
  },
  "marchetti-brands": {
@@ -8710,7 +8709,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:42+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "members-mobile": {
   "ats_checked": "2026-12-23",
@@ -8728,7 +8727,7 @@
   ],
   "stage_est": "Series A",
   "state": "CO",
-  "updated": "2026-12-25T17:17:10+00:00",
+  "updated": "2026-12-26T16:31:02+00:00",
   "year_of_inc": "2022"
  },
  "memverge": {
@@ -8772,7 +8771,7 @@
    "operations": 2,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:53+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "mercury": {
   "ats": "greenhouse",
@@ -8804,7 +8803,7 @@
    "people": 4,
    "sales": 5
   },
-  "updated": "2026-12-25T17:17:34+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "mesh": {
   "ats": "greenhouse",
@@ -8833,7 +8832,7 @@
    "legal": 2,
    "sales": 5
   },
-  "updated": "2026-12-25T17:17:45+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "metai-technology": {
   "ats_checked": "2026-12-02",
@@ -8901,7 +8900,7 @@
    "people": 4,
    "sales": 17
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "middesk": {
   "ats": "ashby",
@@ -8928,7 +8927,7 @@
    "marketing": 3,
    "sales": 5
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "million-dollar-hot-dog-ltd-liability": {
   "ats_checked": "2026-11-27",
@@ -8965,7 +8964,7 @@
   ],
   "stage_est": "Series A",
   "state": "UT",
-  "updated": "2026-12-25T17:17:00+00:00",
+  "updated": "2026-12-26T16:30:51+00:00",
   "year_of_inc": "2023"
  },
  "mio-partners": {
@@ -8987,7 +8986,7 @@
   "team_counts": {
    "engineering": 1
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "mirambio": {
   "ats_checked": "2026-12-02",
@@ -9082,7 +9081,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "modern-treasury": {
   "ats": "ashby",
@@ -9107,7 +9106,7 @@
    "engineering": 2,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:37+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "modulr-finance": {
   "ats": "greenhouse",
@@ -9135,7 +9134,7 @@
    "marketing": 2,
    "sales": 4
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "molekule-group-inc-de": {
   "ats_checked": "2026-11-27",
@@ -9179,7 +9178,7 @@
    "people": 1,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:51+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "monarch-quantum": {
   "ats_checked": "2026-12-15",
@@ -9223,7 +9222,7 @@
    "finance": 3,
    "operations": 2
   },
-  "updated": "2026-12-25T17:17:43+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "monzo": {
   "ats": "greenhouse",
@@ -9254,7 +9253,7 @@
    "people": 1,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:42+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "moonfare": {
   "ats": "greenhouse",
@@ -9282,7 +9281,7 @@
    "operations": 1,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "mortgage-hawaii": {
   "ats_checked": "2026-11-27",
@@ -9323,7 +9322,7 @@
    "engineering": 1,
    "marketing": 1
   },
-  "updated": "2026-12-25T17:17:39+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "mosaic-biosciences": {
   "ats_checked": "2026-11-27",
@@ -9372,7 +9371,7 @@
    "sales": 10,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "mta-acquisitions": {
   "ats_checked": "2026-11-27",
@@ -9573,7 +9572,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:50+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "natter": {
   "ats": "ashby",
@@ -9599,7 +9598,7 @@
    "marketing": 1,
    "sales": 3
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "neucaff": {
   "ats_checked": "2026-12-02",
@@ -9821,7 +9820,7 @@
    "marketing": 1,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "novapharm-enterprises": {
   "ats_checked": "2026-11-27",
@@ -9922,7 +9921,7 @@
    "sales": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "nowcasting-ai": {
   "ats_checked": "2026-12-18",
@@ -9991,7 +9990,7 @@
    "sales": 1,
    "security_it": 5
   },
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "nudalabs": {
   "ats_checked": "2026-12-19",
@@ -10041,7 +10040,7 @@
    "people": 1,
    "sales": 7
   },
-  "updated": "2026-12-25T17:17:41+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "nyra-medical": {
   "ats_checked": "2026-12-22",
@@ -10059,7 +10058,7 @@
   ],
   "stage_est": "Series C+",
   "state": "GA",
-  "updated": "2026-12-25T17:17:20+00:00"
+  "updated": "2026-12-26T16:31:15+00:00"
  },
  "nze": {
   "ats_checked": "2026-12-24",
@@ -10077,7 +10076,7 @@
   ],
   "stage_est": "Seed",
   "state": "AZ",
-  "updated": "2026-12-25T17:17:00+00:00",
+  "updated": "2026-12-26T16:30:51+00:00",
   "year_of_inc": "2024"
  },
  "oak-hill-advisors": {
@@ -10101,7 +10100,7 @@
   "team_counts": {
    "people": 1
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "observity": {
   "ats_checked": "2026-12-15",
@@ -10184,7 +10183,7 @@
    "people": 1,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "odd-couple-broadway-ltd-liability": {
   "ats_checked": "2026-12-15",
@@ -10234,7 +10233,7 @@
    "sales": 29,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "omniloy": {
   "ats_checked": "2026-11-27",
@@ -10412,7 +10411,7 @@
    "marketing": 1,
    "sales": 5
   },
-  "updated": "2026-12-25T17:17:53+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "otonomi": {
   "ats_checked": "2026-12-15",
@@ -10498,7 +10497,7 @@
    "operations": 2,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:51+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "overland-ai": {
   "ats_checked": "2026-12-17",
@@ -10604,7 +10603,7 @@
    "marketing": 1,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:43+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "pageport": {
   "ats_checked": "2026-12-19",
@@ -10653,7 +10652,7 @@
    "people": 1,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "pansynapse-labs": {
   "ats_checked": "2026-12-15",
@@ -10694,7 +10693,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "parafin": {
   "ats": "ashby",
@@ -10709,7 +10708,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "paragility": {
   "ats_checked": "2026-12-19",
@@ -10794,7 +10793,7 @@
    "people": 3,
    "sales": 9
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "paxos": {
   "ats": "ashby",
@@ -10825,7 +10824,7 @@
    "marketing": 2,
    "security_it": 3
   },
-  "updated": "2026-12-25T17:17:41+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "payward": {
   "ats": "ashby",
@@ -10863,7 +10862,7 @@
    "sales": 1,
    "security_it": 7
   },
-  "updated": "2026-12-25T17:17:11+00:00"
+  "updated": "2026-12-26T16:31:04+00:00"
  },
  "pdt-partners": {
   "ats": "greenhouse",
@@ -10891,7 +10890,7 @@
    "operations": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "peopleone-health": {
   "ats_checked": "2026-12-05",
@@ -10933,7 +10932,7 @@
    "engineering": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "perpay": {
   "ats": "greenhouse",
@@ -10986,7 +10985,7 @@
    "operations": 2,
    "sales": 2
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "petfive-brands-global-holding": {
   "ats_checked": "2026-12-17",
@@ -11131,7 +11130,7 @@
    "people": 10,
    "sales": 31
   },
-  "updated": "2026-12-25T17:17:39+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "pinpoint-analytics": {
   "ats_checked": "2026-12-02",
@@ -11229,7 +11228,7 @@
    "sales": 21,
    "security_it": 5
   },
-  "updated": "2026-12-25T17:17:34+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "platform-golf": {
   "ats_checked": "2026-11-28",
@@ -11276,7 +11275,7 @@
    "marketing": 1,
    "sales": 5
   },
-  "updated": "2026-12-25T17:17:43+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "plexera-networks": {
   "ats_checked": "2026-12-05",
@@ -11325,7 +11324,7 @@
    "sales": 5,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:52+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "podgo": {
   "ats_checked": "2026-11-28",
@@ -11370,7 +11369,7 @@
    "sales": 3,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "pointskash": {
   "ats_checked": "2026-11-27",
@@ -11419,7 +11418,7 @@
    "people": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "population-stewardship-01-06": {
   "ats_checked": "2026-11-27",
@@ -11521,7 +11520,7 @@
    "customer": 1,
    "people": 1
   },
-  "updated": "2026-12-25T17:17:43+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "primos-beverage": {
   "ats_checked": "2026-12-23",
@@ -11539,7 +11538,7 @@
   ],
   "stage_est": "Seed",
   "state": "CA",
-  "updated": "2026-12-25T17:17:11+00:00"
+  "updated": "2026-12-26T16:31:04+00:00"
  },
  "profound": {
   "ats": "ashby",
@@ -11572,7 +11571,7 @@
    "sales": 19,
    "security_it": 4
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "project-charlie-holdco": {
   "ats_checked": "2026-11-27",
@@ -11583,7 +11582,7 @@
   "industry": "Other Technology",
   "legal_name": "Project Charlie Holdco, LLC",
   "name": "Project Charlie Holdco",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -11602,7 +11601,7 @@
   "industry": "Other Technology",
   "legal_name": "Project Orca, Inc.",
   "name": "Project Orca",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -11640,7 +11639,7 @@
   "industry": "Other Technology",
   "legal_name": "PromAItheon ICSec, Inc.",
   "name": "PromAItheon ICSec",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -11666,7 +11665,7 @@
   ],
   "stage_est": "Series A",
   "state": "FL",
-  "updated": "2026-12-25T17:17:01+00:00",
+  "updated": "2026-12-26T16:30:52+00:00",
   "year_of_inc": "2026"
  },
  "public": {
@@ -11679,7 +11678,7 @@
    "New York, New York"
   ],
   "name": "Public",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 5,
   "size_est": "under 50",
   "sources": [
@@ -11691,7 +11690,7 @@
    "marketing": 1,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:34+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "public-policy-holding": {
   "ats_checked": "2026-12-16",
@@ -11702,7 +11701,7 @@
   "industry": "Other",
   "legal_name": "Public Policy Holding Company, Inc.",
   "name": "Public Policy Holding",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -11739,7 +11738,7 @@
   "industry": "Biotechnology",
   "legal_name": "Quagga Health, Inc.",
   "name": "Quagga Health",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -11801,7 +11800,7 @@
   ],
   "stage_est": "Seed",
   "state": "CA",
-  "updated": "2026-12-25T17:17:11+00:00",
+  "updated": "2026-12-26T16:31:04+00:00",
   "year_of_inc": "2025"
  },
  "r-potential": {
@@ -11813,7 +11812,7 @@
   "industry": "Other",
   "legal_name": "r.Potential Inc.",
   "name": "r.Potential",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -11832,7 +11831,7 @@
   "industry": "Other Technology",
   "legal_name": "Rad Technologies Inc.",
   "name": "Rad Technologies",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "$1,000,001 - $5,000,000",
   "sources": [
    "formd"
@@ -11855,7 +11854,7 @@
    "New York, NY"
   ],
   "name": "Rain",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 46,
   "size_est": "200-500",
   "sources": [
@@ -11872,7 +11871,7 @@
    "sales": 5,
    "security_it": 5
   },
-  "updated": "2026-12-25T17:17:50+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "raine": {
   "ats": "lever",
@@ -11890,7 +11889,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "ramp": {
   "ats": "ashby",
@@ -11906,7 +11905,7 @@
    "New York, NY (HQ) | Remote (Canada) | San Francisco, CA | Remote (US)"
   ],
   "name": "Ramp",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 178,
   "size_est": "500+",
   "sources": [
@@ -11924,7 +11923,7 @@
    "sales": 41,
    "security_it": 4
   },
-  "updated": "2026-12-25T17:17:34+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "range": {
   "ats": "greenhouse",
@@ -11936,7 +11935,7 @@
    "Toronto, ON, Canada"
   ],
   "name": "Range",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 26,
   "size_est": "200-500",
   "sources": [
@@ -11949,7 +11948,7 @@
    "marketing": 3,
    "sales": 3
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "rangeview": {
   "ats_checked": "2026-12-15",
@@ -11997,7 +11996,7 @@
   "industry": "Other Health Care",
   "legal_name": "Reach Neuro, Inc.",
   "name": "Reach Neuro",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -12024,7 +12023,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "recast-systems": {
   "ats_checked": "2026-12-05",
@@ -12035,7 +12034,7 @@
   "industry": "Other",
   "legal_name": "Recast Systems Inc.",
   "name": "Recast Systems",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -12061,7 +12060,7 @@
   ],
   "stage_est": "Seed",
   "state": "CA",
-  "updated": "2026-12-25T17:17:01+00:00"
+  "updated": "2026-12-26T16:30:53+00:00"
  },
  "recover-water-revenue": {
   "ats_checked": "2026-12-18",
@@ -12109,14 +12108,14 @@
   "industry": "Other Technology",
   "legal_name": "Regime Labs Inc.",
   "name": "Regime Labs",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
   ],
   "stage_est": "Series B",
   "state": "DE",
-  "updated": "2026-12-25T17:17:02+00:00",
+  "updated": "2026-12-26T16:30:53+00:00",
   "year_of_inc": "2026"
  },
  "reliever": {
@@ -12224,7 +12223,7 @@
    "sales": 7,
    "security_it": 5
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "ridgeline": {
   "ats": "greenhouse",
@@ -12241,7 +12240,7 @@
   ],
   "name": "Ridgeline",
   "news_checked": "2026-12-22",
-  "open_roles": 21,
+  "open_roles": 20,
   "size_est": "200-500",
   "sources": [
    "watchlist"
@@ -12257,7 +12256,7 @@
    "sales": 5,
    "security_it": 3
   },
-  "updated": "2026-12-25T17:17:39+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "riemann-computing": {
   "ats_checked": "2026-11-27",
@@ -12307,7 +12306,7 @@
    "sales": 9,
    "security_it": 3
   },
-  "updated": "2026-12-25T17:17:41+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "rise-works": {
   "ats_checked": "2026-11-27",
@@ -12361,7 +12360,7 @@
   ],
   "name": "Robinhood",
   "news_checked": "2026-12-22",
-  "open_roles": 218,
+  "open_roles": 217,
   "size_est": "500+",
   "sources": [
    "watchlist"
@@ -12369,7 +12368,7 @@
   "team_counts": {
    "customer": 21,
    "data": 15,
-   "engineering": 75,
+   "engineering": 74,
    "finance": 10,
    "legal": 3,
    "marketing": 11,
@@ -12378,7 +12377,7 @@
    "sales": 2,
    "security_it": 4
   },
-  "updated": "2026-12-25T17:17:34+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "robotic-research-opco": {
   "ats_checked": "2026-11-27",
@@ -12449,7 +12448,7 @@
    "sales": 19,
    "security_it": 7
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "rubisc": {
   "ats_checked": "2026-12-04",
@@ -12508,7 +12507,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:53+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "rythm-health": {
   "ats_checked": "2026-12-19",
@@ -12545,7 +12544,7 @@
   ],
   "stage_est": "Series B",
   "state": "NY",
-  "updated": "2026-12-25T17:17:02+00:00",
+  "updated": "2026-12-26T16:30:53+00:00",
   "year_of_inc": "2023"
  },
  "safe-oil": {
@@ -12682,7 +12681,7 @@
    "sales": 12,
    "security_it": 3
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "savlamar": {
   "ats_checked": "2026-11-27",
@@ -12730,7 +12729,7 @@
    "operations": 3,
    "sales": 4
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "schaefer-brush-holdco": {
   "ats_checked": "2026-12-02",
@@ -12778,7 +12777,7 @@
    "operations": 2,
    "people": 2
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "seaboard-assets": {
   "ats_checked": "2026-11-27",
@@ -12908,7 +12907,7 @@
   ],
   "stage_est": "Series B",
   "state": "TX",
-  "updated": "2026-12-25T17:17:22+00:00",
+  "updated": "2026-12-26T16:31:17+00:00",
   "year_of_inc": "2026"
  },
  "setpoint": {
@@ -12936,7 +12935,7 @@
    "operations": 1,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:46+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "shift-ev": {
   "ats_checked": "2026-12-04",
@@ -13066,7 +13065,7 @@
   ],
   "stage_est": "Seed",
   "state": "CA",
-  "updated": "2026-12-25T17:17:22+00:00",
+  "updated": "2026-12-26T16:31:18+00:00",
   "year_of_inc": "2025"
  },
  "sivotec": {
@@ -13170,7 +13169,7 @@
   "industry": "Other Health Care",
   "legal_name": "Soar Health Inc.",
   "name": "Soar Health",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -13195,7 +13194,7 @@
   ],
   "stage_est": "Series A",
   "state": "DE",
-  "updated": "2026-12-25T17:17:12+00:00"
+  "updated": "2026-12-26T16:31:05+00:00"
  },
  "sofi": {
   "ats": "greenhouse",
@@ -13229,7 +13228,7 @@
    "sales": 2,
    "security_it": 4
   },
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "solar-landscape": {
   "ats": "lever",
@@ -13257,7 +13256,7 @@
    "legal": 1,
    "operations": 2
   },
-  "updated": "2026-12-25T17:17:53+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "somewhere-in-the-city-ltd-liability": {
   "ats_checked": "2026-11-27",
@@ -13299,7 +13298,7 @@
    "engineering": 2,
    "operations": 1
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "soulix": {
   "ats_checked": "2026-12-15",
@@ -13380,7 +13379,7 @@
    "sales": 3,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:46+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "spakl-tech": {
   "ats_checked": "2026-11-27",
@@ -13455,7 +13454,7 @@
   ],
   "stage_est": "Series A",
   "state": "CT",
-  "updated": "2026-12-25T17:17:02+00:00",
+  "updated": "2026-12-26T16:30:54+00:00",
   "year_of_inc": "2026"
  },
  "standard-cognition": {
@@ -13489,7 +13488,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:45+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "state-of-stick": {
   "ats_checked": "2026-12-04",
@@ -13523,7 +13522,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:46+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "stealth-critical-metals": {
   "ats_checked": "2026-12-15",
@@ -13586,7 +13585,7 @@
    "customer": 1,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "stepstone-group": {
   "ats": "greenhouse",
@@ -13619,7 +13618,7 @@
    "sales": 4,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:58+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "stereotaxis": {
   "ats_checked": "2026-11-27",
@@ -13779,7 +13778,7 @@
   "industry": "Environmental Services",
   "legal_name": "StratX Landfill Covers Corp",
   "name": "StratX Landfill Covers",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -13840,7 +13839,7 @@
    "sales": 188,
    "security_it": 25
   },
-  "updated": "2026-12-25T17:17:34+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "summit-brewing": {
   "ats_checked": "2026-11-27",
@@ -13994,7 +13993,7 @@
   "team_counts": {
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "symbiosis-technologies": {
   "ats_checked": "2026-12-05",
@@ -14050,7 +14049,7 @@
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:45+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "synmax": {
   "ats_checked": "2026-12-17",
@@ -14132,7 +14131,7 @@
    "people": 2,
    "sales": 4
   },
-  "updated": "2026-12-25T17:17:41+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "talk-dog": {
   "ats_checked": "2026-12-02",
@@ -14169,7 +14168,7 @@
   ],
   "stage_est": "Series C+",
   "state": "NC",
-  "updated": "2026-12-25T17:17:03+00:00"
+  "updated": "2026-12-26T16:30:54+00:00"
  },
  "telesti-labs": {
   "ats_checked": "2026-12-22",
@@ -14187,7 +14186,7 @@
   ],
   "stage_est": "Seed",
   "state": "TX",
-  "updated": "2026-12-25T17:17:23+00:00",
+  "updated": "2026-12-26T16:31:18+00:00",
   "year_of_inc": "2026"
  },
  "tempo-xyz": {
@@ -14204,7 +14203,7 @@
    "San Francisco Office"
   ],
   "name": "tempo-xyz",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 10,
   "size_est": "50-200",
   "sources": [
@@ -14216,7 +14215,7 @@
    "people": 1,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:53+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "tendrils-compute": {
   "ats_checked": "2026-11-27",
@@ -14227,7 +14226,7 @@
   "industry": "Other",
   "legal_name": "Tendrils Compute Corp",
   "name": "Tendrils Compute",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -14265,7 +14264,7 @@
   "industry": "Other",
   "legal_name": "THORO, INC.",
   "name": "THORO",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -14287,7 +14286,7 @@
    "United States, New York, New York City"
   ],
   "name": "Thought Machine",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 26,
   "size_est": "200-500",
   "sources": [
@@ -14298,7 +14297,7 @@
    "engineering": 15,
    "security_it": 7
   },
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "thoughtlead-technologies": {
   "ats_checked": "2026-12-15",
@@ -14335,7 +14334,7 @@
   ],
   "stage_est": "Series B",
   "state": "TN",
-  "updated": "2026-12-25T17:17:13+00:00",
+  "updated": "2026-12-26T16:31:06+00:00",
   "year_of_inc": "2022"
  },
  "tide": {
@@ -14352,7 +14351,7 @@
    "India, Delhi NCR"
   ],
   "name": "Tide",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 81,
   "size_est": "500+",
   "sources": [
@@ -14369,7 +14368,7 @@
    "sales": 8,
    "security_it": 4
   },
-  "updated": "2026-12-25T17:17:43+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "tiger-global": {
   "ats": "ashby",
@@ -14381,7 +14380,7 @@
    "San Francisco"
   ],
   "name": "Tiger Global",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 4,
   "size_est": "under 50",
   "sources": [
@@ -14390,7 +14389,7 @@
   "team_counts": {
    "engineering": 4
   },
-  "updated": "2026-12-25T17:17:57+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "tinfoil": {
   "ats": "greenhouse",
@@ -14432,7 +14431,7 @@
   "industry": "Other Technology",
   "legal_name": "tinyGuardian Inc",
   "name": "tinyGuardian",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -14452,7 +14451,7 @@
    "New York "
   ],
   "name": "Titan",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 13,
   "size_est": "50-200",
   "sources": [
@@ -14462,7 +14461,7 @@
    "engineering": 4,
    "marketing": 5
   },
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "toast": {
   "ats": "greenhouse",
@@ -14478,8 +14477,8 @@
    "Arlington, TX "
   ],
   "name": "Toast",
-  "news_checked": "2026-12-21",
-  "open_roles": 307,
+  "news_checked": "2026-12-26",
+  "open_roles": 306,
   "size_est": "500+",
   "sources": [
    "watchlist"
@@ -14487,7 +14486,7 @@
   "team_counts": {
    "customer": 8,
    "data": 10,
-   "engineering": 50,
+   "engineering": 49,
    "finance": 10,
    "legal": 2,
    "marketing": 5,
@@ -14496,7 +14495,7 @@
    "sales": 189,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "topcar-media": {
   "ats_checked": "2026-12-17",
@@ -14533,7 +14532,7 @@
   ],
   "stage_est": "Series B",
   "state": "TX",
-  "updated": "2026-12-25T17:17:23+00:00",
+  "updated": "2026-12-26T16:31:18+00:00",
   "year_of_inc": "2024"
  },
  "tracksuit": {
@@ -14550,7 +14549,7 @@
    "New York, United States"
   ],
   "name": "Tracksuit",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 5,
   "size_est": "under 50",
   "sources": [
@@ -14563,7 +14562,7 @@
    "finance": 1,
    "marketing": 1
   },
-  "updated": "2026-12-25T17:17:54+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "tractian": {
   "ats": "lever",
@@ -14604,7 +14603,7 @@
    "London"
   ],
   "name": "Trading 212",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 41,
   "size_est": "200-500",
   "sources": [
@@ -14619,7 +14618,7 @@
    "people": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:44+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "traversal-health": {
   "ats_checked": "2026-12-03",
@@ -14630,7 +14629,7 @@
   "industry": "Other Health Care",
   "legal_name": "Traversal Health, Inc.",
   "name": "Traversal Health",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -14656,7 +14655,7 @@
   ],
   "stage_est": "Seed",
   "state": "MD",
-  "updated": "2026-12-25T17:17:13+00:00",
+  "updated": "2026-12-26T16:31:07+00:00",
   "year_of_inc": "2025"
  },
  "treasury-prime": {
@@ -14670,7 +14669,7 @@
    "San Francisco, California / Remote US / Remote Canada"
   ],
   "name": "Treasury Prime",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 2,
   "size_est": "under 50",
   "sources": [
@@ -14679,7 +14678,7 @@
   "team_counts": {
    "engineering": 1
   },
-  "updated": "2026-12-25T17:17:45+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "tribexa": {
   "ats_checked": "2026-12-24",
@@ -14697,7 +14696,7 @@
   ],
   "stage_est": "Seed",
   "state": "DE",
-  "updated": "2026-12-25T17:17:03+00:00"
+  "updated": "2026-12-26T16:30:55+00:00"
  },
  "triple-8-mines": {
   "ats_checked": "2026-12-23",
@@ -14715,7 +14714,7 @@
   ],
   "stage_est": "Series A",
   "state": "WY",
-  "updated": "2026-12-25T17:17:13+00:00",
+  "updated": "2026-12-26T16:31:07+00:00",
   "year_of_inc": "2026"
  },
  "true-north-450": {
@@ -14749,7 +14748,7 @@
    "United Kingdom"
   ],
   "name": "TrueLayer",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 5,
   "size_est": "under 50",
   "sources": [
@@ -14760,7 +14759,7 @@
    "finance": 2,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:42+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "trulogik": {
   "ats_checked": "2026-12-18",
@@ -14818,7 +14817,7 @@
    "sales": 12,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:23+00:00"
+  "updated": "2026-12-26T16:31:19+00:00"
  },
  "twenty-one-apples-ltd-liability": {
   "ats_checked": "2026-12-15",
@@ -14866,7 +14865,7 @@
   "industry": "Other Technology",
   "legal_name": "TYDAL TECHNOLOGIES, INC.",
   "name": "TYDAL TECHNOLOGIES",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -14905,7 +14904,7 @@
    "Tel Aviv Office"
   ],
   "name": "Unit",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 1,
   "size_est": "under 50",
   "sources": [
@@ -14914,7 +14913,7 @@
   "team_counts": {
    "engineering": 1
   },
-  "updated": "2026-12-25T17:17:37+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "unite-genomics": {
   "ats_checked": "2026-12-15",
@@ -14943,7 +14942,7 @@
   "industry": "Biotechnology",
   "legal_name": "Univital Inc",
   "name": "Univital",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -14967,14 +14966,14 @@
    "Canada (Remote)"
   ],
   "name": "Upgrade",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 0,
   "size_est": "under 50",
   "sources": [
    "watchlist"
   ],
   "team_counts": {},
-  "updated": "2026-12-25T17:17:38+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "upstage-ai": {
   "ats_checked": "2026-12-03",
@@ -14985,7 +14984,7 @@
   "industry": "Other Technology",
   "legal_name": "Upstage AI, Inc.",
   "name": "Upstage AI",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15004,7 +15003,7 @@
   "industry": "Manufacturing",
   "legal_name": "Upwell Cosmetics, PBC",
   "name": "Upwell Cosmetics",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15022,7 +15021,7 @@
   "industry": "Other Technology",
   "legal_name": "US Chemical Technologies, Inc.",
   "name": "US Chemical Technologies",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15041,7 +15040,7 @@
   "industry": "Other",
   "legal_name": "Valid8 Financial, Inc.",
   "name": "Valid8 Financial",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15065,7 +15064,7 @@
    "Remote"
   ],
   "name": "Valon",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 28,
   "size_est": "200-500",
   "sources": [
@@ -15080,7 +15079,7 @@
    "sales": 3,
    "security_it": 3
   },
-  "updated": "2026-12-25T17:17:39+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "valor-scientific": {
   "ats_checked": "2026-11-27",
@@ -15091,7 +15090,7 @@
   "industry": "Biotechnology",
   "legal_name": "Valor Scientific, Inc.",
   "name": "Valor Scientific",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15117,7 +15116,7 @@
   ],
   "stage_est": "Series B",
   "state": "TX",
-  "updated": "2026-12-25T17:17:23+00:00",
+  "updated": "2026-12-26T16:31:19+00:00",
   "year_of_inc": "2026"
  },
  "valorfield-impact-investments-01-25": {
@@ -15136,7 +15135,7 @@
   ],
   "stage_est": "Series B",
   "state": "TX",
-  "updated": "2026-12-25T17:17:24+00:00",
+  "updated": "2026-12-26T16:31:19+00:00",
   "year_of_inc": "2026"
  },
  "valorfirst-impact-investments-01-25": {
@@ -15155,7 +15154,7 @@
   ],
   "stage_est": "Series B",
   "state": "TX",
-  "updated": "2026-12-25T17:17:24+00:00",
+  "updated": "2026-12-26T16:31:19+00:00",
   "year_of_inc": "2026"
  },
  "vanta": {
@@ -15177,7 +15176,7 @@
    "Remote - UK | London, UK"
   ],
   "name": "Vanta",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 37,
   "revenue_range": "Decline to Disclose",
   "size_est": "200-500",
@@ -15195,7 +15194,7 @@
    "sales": 18,
    "security_it": 5
   },
-  "updated": "2026-12-25T17:17:39+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "vardera-labs": {
   "ats_checked": "2026-12-23",
@@ -15213,7 +15212,7 @@
   ],
   "stage_est": "Seed",
   "state": "MA",
-  "updated": "2026-12-25T17:17:13+00:00",
+  "updated": "2026-12-26T16:31:07+00:00",
   "year_of_inc": "2025"
  },
  "vdyne": {
@@ -15250,7 +15249,7 @@
   ],
   "stage_est": "Series A",
   "state": "NY",
-  "updated": "2026-12-25T17:17:03+00:00"
+  "updated": "2026-12-26T16:30:55+00:00"
  },
  "vektor-medical": {
   "ats_checked": "2026-12-05",
@@ -15331,7 +15330,7 @@
   "industry": "Biotechnology",
   "legal_name": "Ventaris Surgical, Inc.",
   "name": "Ventaris Surgical",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15369,7 +15368,7 @@
   "industry": "Other Technology",
   "legal_name": "Vero AI, Inc.",
   "name": "Vero AI",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15464,7 +15463,7 @@
   "industry": "Other Technology",
   "legal_name": "Visaic, Inc.",
   "name": "Visaic",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15483,7 +15482,7 @@
    "New York, NY"
   ],
   "name": "Vise",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 14,
   "size_est": "50-200",
   "sources": [
@@ -15497,7 +15496,7 @@
    "people": 1,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:45+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "vivace-therapeutics": {
   "ats_checked": "2026-12-15",
@@ -15546,7 +15545,7 @@
    "New York"
   ],
   "name": "Warp",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 18,
   "size_est": "50-200",
   "sources": [
@@ -15560,7 +15559,7 @@
    "sales": 5,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:55+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "waterscore": {
   "ats_checked": "2026-12-24",
@@ -15578,7 +15577,7 @@
   ],
   "stage_est": "Seed",
   "state": "CO",
-  "updated": "2026-12-25T17:17:03+00:00",
+  "updated": "2026-12-26T16:30:55+00:00",
   "year_of_inc": "2026"
  },
  "we-are-out-there-ltd-liability": {
@@ -15616,7 +15615,7 @@
   ],
   "stage_est": "Series A",
   "state": "GA",
-  "updated": "2026-12-25T17:17:14+00:00",
+  "updated": "2026-12-26T16:31:07+00:00",
   "year_of_inc": "2023"
  },
  "wealthfront": {
@@ -15633,7 +15632,7 @@
    "Palo Alto, CA (Open to US-based Remote) | Austin, TX | San Antonio, TX"
   ],
   "name": "Wealthfront",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 12,
   "size_est": "50-200",
   "sources": [
@@ -15645,7 +15644,7 @@
    "operations": 3,
    "sales": 1
   },
-  "updated": "2026-12-25T17:17:34+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "wealthsimple": {
   "ats": "ashby",
@@ -15661,7 +15660,7 @@
    "Toronto Headquarters"
   ],
   "name": "Wealthsimple",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 26,
   "size_est": "200-500",
   "sources": [
@@ -15676,7 +15675,7 @@
    "people": 1,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:46+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "wellsort": {
   "ats_checked": "2026-12-04",
@@ -15687,7 +15686,7 @@
   "industry": "Other Technology",
   "legal_name": "WellSort, Inc.",
   "name": "WellSort",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15748,7 +15747,7 @@
    "Boston, Massachusetts"
   ],
   "name": "William Blair",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 54,
   "size_est": "200-500",
   "sources": [
@@ -15763,7 +15762,7 @@
    "sales": 1,
    "security_it": 1
   },
-  "updated": "2026-12-25T17:17:56+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "wise": {
   "ats": "greenhouse",
@@ -15779,7 +15778,7 @@
    "Detroit, Michigan"
   ],
   "name": "Wise",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 18,
   "size_est": "50-200",
   "sources": [
@@ -15788,7 +15787,7 @@
   "team_counts": {
    "sales": 18
   },
-  "updated": "2026-12-25T17:17:42+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "wraggemamma": {
   "ats_checked": "2026-12-15",
@@ -15836,7 +15835,7 @@
   "industry": "Biotechnology",
   "legal_name": "XaTek, Inc.",
   "name": "XaTek",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15861,7 +15860,7 @@
   ],
   "stage_est": "Series A",
   "state": "TX",
-  "updated": "2026-12-25T17:17:04+00:00"
+  "updated": "2026-12-26T16:30:56+00:00"
  },
  "zamorak": {
   "ats_checked": "2026-11-27",
@@ -15872,7 +15871,7 @@
   "industry": "Other Technology",
   "legal_name": "Zamorak Inc.",
   "name": "Zamorak",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "revenue_range": "Decline to Disclose",
   "sources": [
    "formd"
@@ -15899,7 +15898,7 @@
    "Ukraine"
   ],
   "name": "Zeely",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 24,
   "revenue_range": "Decline to Disclose",
   "size_est": "200-500",
@@ -15927,7 +15926,7 @@
   ],
   "stage_est": "Series B",
   "state": "CA",
-  "updated": "2026-12-25T17:17:04+00:00"
+  "updated": "2026-12-26T16:30:56+00:00"
  },
  "zip-security": {
   "ats": "ashby",
@@ -15942,7 +15941,7 @@
    "Washington, D.C. | New York City"
   ],
   "name": "Zip Security",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 4,
   "size_est": "under 50",
   "sources": [
@@ -15952,7 +15951,7 @@
    "customer": 2,
    "sales": 2
   },
-  "updated": "2026-12-25T17:18:01+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  },
  "zopa": {
   "ats": "lever",
@@ -15966,7 +15965,7 @@
    "Manchester | London"
   ],
   "name": "Zopa",
-  "news_checked": "2026-12-21",
+  "news_checked": "2026-12-26",
   "open_roles": 32,
   "size_est": "200-500",
   "sources": [
@@ -15980,6 +15979,6 @@
    "sales": 1,
    "security_it": 2
   },
-  "updated": "2026-12-25T17:17:42+00:00"
+  "updated": "2026-12-26T16:31:35+00:00"
  }
 }
